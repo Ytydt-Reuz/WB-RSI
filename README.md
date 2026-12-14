@@ -147,16 +147,10 @@ and model weights retain their upstream terms. See the
 If you find WB-RSI useful, please cite:
 
 ```bibtex
-@misc{zhang2026wbrsi,
-  title         = {{WB-RSI}: Recursive Self-Improvement for Humanoid Whole-Body
-                   Manipulation through World-Model Planning and Active Perception},
-  author        = {Zhang, Yutian and Ma, Siyuan and Huang, Runhan and Zhu, Hanyu
-                   and Gao, Yudong and Zhang, Boshi and Zhang, Fenghua and Ming, Yuhang
-                   and Chi, Haozhen and Hou, Dibo and Huang, Xiaojin and Yu, Qiaojun},
-  year          = {2026},
-  eprint        = {2611.41697},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.RO},
-  url           = {https://arxiv.org/abs/2611.41697}
+@article{zhang2026wb,
+  title={WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception},
+  author={Zhang, Yutian and Ma, Siyuan and Huang, Runhan and Zhu, Hanyu and Gao, Yudong and Zhang, Boshi and Zhang, Fenghua and Ming, Yuhang and Chi, Haozhen and Hou, Dibo and others},
+  journal={arXiv preprint arXiv:2611.41697},
+  year={2026}
 }
 ```
