@@ -1,0 +1,4788 @@
+{
+  "summary": {
+    "backend": "deepseek",
+    "development_rounds": 2,
+    "policy_sha256": "004eb516a30cc7df7dd544c40b40a71876ba9a86b2d99c9ed4880d108b7c42f5",
+    "seed": 2026111601,
+    "episodes": 10,
+    "successes": 10,
+    "falls": 0,
+    "invalid": 0,
+    "mean_physics_s": 9.2248,
+    "setting": "high_ap",
+    "initially_hidden": 10,
+    "locked": 10
+  },
+  "development": [
+    {
+      "seed": 2026121301,
+      "episodes": [
+        {
+          "layout_id": "g1_bottle_00",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 8.598,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "lateral",
+              "estimated_xyz_m": [
+                0.4388,
+                -0.1723,
+                1.4292
+              ],
+              "action": "sweep_forward",
+              "view_index": 0,
+              "start_s": 5.0,
+              "status": "success",
+              "end_s": 8.598
+            }
+          ],
+          "initial_blue_pixels": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "views": [
+            {
+              "view_pitch_rad": 0.38,
+              "start_s": 2.0,
+              "locked": true,
+              "frames": [
+                {
+                  "time_s": 2.8,
+                  "pitch_rad": -0.30817,
+                  "pixels": 1905,
+                  "bbox": [
+                    387,
+                    19,
+                    424,
+                    80
+                  ],
+                  "xyz_m": [
+                    0.43897,
+                    -0.17215,
+                    1.42915
+                  ]
+                },
+                {
+                  "time_s": 2.9,
+                  "pitch_rad": -0.35375,
+                  "pixels": 1839,
+                  "bbox": [
+                    400,
+                    29,
+                    438,
+                    88
+                  ],
+                  "xyz_m": [
+                    0.43881,
+                    -0.1723,
+                    1.42927
+                  ]
+                },
+                {
+                  "time_s": 3.0,
+                  "pitch_rad": -0.37703,
+                  "pixels": 1936,
+                  "bbox": [
+                    410,
+                    22,
+                    450,
+                    81
+                  ],
+                  "xyz_m": [
+                    0.43844,
+                    -0.17277,
+                    1.42901
+                  ]
+                }
+              ],
+              "peak_command_rad": 0.38,
+              "ready_s": 5.0
+            }
+          ],
+          "support_height_m": 1.3303859510017446,
+          "evaluator_sha256": "a5a6d467860b2753fee796bf004d68bb2089a83699083bb3a9f919df50b8fe03"
+        },
+        {
+          "layout_id": "g1_bottle_01",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 8.47,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "lateral",
+              "estimated_xyz_m": [
+                0.4552,
+                -0.1702,
+                1.4221
+              ],
+              "action": "sweep_side",
+              "view_index": 0,
+              "start_s": 5.0,
+              "status": "success",
+              "end_s": 8.47
+            }
+          ],
+          "initial_blue_pixels": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "views": [
+            {
+              "view_pitch_rad": 0.38,
+              "start_s": 2.0,
+              "locked": true,
+              "frames": [
+                {
+                  "time_s": 2.8,
+                  "pitch_rad": -0.30817,
+                  "pixels": 1176,
+                  "bbox": [
+                    388,
+                    32,
+                    416,
+                    81
+                  ],
+                  "xyz_m": [
+                    0.45536,
+                    -0.17016,
+                    1.42212
+                  ]
+                },
+                {
+                  "time_s": 2.9,
+                  "pitch_rad": -0.35375,
+                  "pixels": 1132,
+                  "bbox": [
+                    401,
+                    42,
+                    430,
+                    88
+                  ],
+                  "xyz_m": [
+                    0.45518,
+                    -0.17021,
+                    1.42182
+                  ]
+                },
+                {
+                  "time_s": 3.0,
+                  "pitch_rad": -0.37703,
+                  "pixels": 1182,
+                  "bbox": [
+                    410,
+                    36,
+                    441,
+                    82
+                  ],
+                  "xyz_m": [
+                    0.45496,
+                    -0.17062,
+                    1.42219
+                  ]
+                }
+              ],
+              "peak_command_rad": 0.38,
+              "ready_s": 5.0
+            }
+          ],
+          "support_height_m": 1.3402502246945676,
+          "evaluator_sha256": "e826fb4182092b2f89e6e64119b1c819450739fb198bc899ef945e7b7ac76bb0"
+        },
+        {
+          "layout_id": "g1_bottle_02",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 20.864,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "lateral",
+              "estimated_xyz_m": [
+                0.5089,
+                0.1513,
+                1.4358
+              ],
+              "action": "sweep_high",
+              "view_index": 0,
+              "start_s": 5.0,
+              "status": "miss",
+              "end_s": 13.2
+            },
+            {
+              "region": "lateral",
+              "estimated_xyz_m": [
+                0.5055,
+                0.1514,
+                1.4357
+              ],
+              "action": "sweep_forward",
+              "view_index": 1,
+              "start_s": 16.2,
+              "status": "success",
+              "end_s": 20.864
+            }
+          ],
+          "initial_blue_pixels": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "views": [
+            {
+              "view_pitch_rad": 0.38,
+              "start_s": 2.0,
+              "locked": true,
+              "frames": [
+                {
+                  "time_s": 2.8,
+                  "pitch_rad": -0.30817,
+                  "pixels": 1303,
+                  "bbox": [
+                    269,
+                    65,
+                    295,
+                    121
+                  ],
+                  "xyz_m": [
+                    0.50905,
+                    0.15114,
+                    1.43583
+                  ]
+                },
+                {
+                  "time_s": 2.9,
+                  "pitch_rad": -0.35375,
+                  "pixels": 1129,
+                  "bbox": [
+                    284,
+                    78,
+                    309,
+                    130
+                  ],
+                  "xyz_m": [
+                    0.50888,
+                    0.15148,
+                    1.43565
+                  ]
+                },
+                {
+                  "time_s": 3.0,
+                  "pitch_rad": -0.37703,
+                  "pixels": 1117,
+                  "bbox": [
+                    290,
+                    77,
+                    316,
+                    128
+                  ],
+                  "xyz_m": [
+                    0.5088,
+                    0.15131,
+                    1.43578
+                  ]
+                }
+              ],
+              "peak_command_rad": 0.38,
+              "ready_s": 5.0
+            },
+            {
+              "view_pitch_rad": 0.38,
+              "start_s": 13.2,
+              "locked": true,
+              "frames": [
+                {
+                  "time_s": 14.0,
+                  "pitch_rad": -0.30847,
+                  "pixels": 1333,
+                  "bbox": [
+                    271,
+                    65,
+                    297,
+                    122
+                  ],
+                  "xyz_m": [
+                    0.50568,
+                    0.15141,
+                    1.43588
+                  ]
+                },
+                {
+                  "time_s": 14.1,
+                  "pitch_rad": -0.35514,
+                  "pixels": 1156,
+                  "bbox": [
+                    286,
+                    78,
+                    312,
+                    131
+                  ],
+                  "xyz_m": [
+                    0.50547,
+                    0.15123,
+                    1.4357
+                  ]
+                },
+                {
+                  "time_s": 14.2,
+                  "pitch_rad": -0.37943,
+                  "pixels": 1121,
+                  "bbox": [
+                    288,
+                    78,
+                    313,
+                    129
+                  ],
+                  "xyz_m": [
+                    0.50525,
+                    0.15137,
+                    1.43559
+                  ]
+                }
+              ],
+              "peak_command_rad": 0.38,
+              "ready_s": 16.2
+            }
+          ],
+          "support_height_m": 1.3268123672771486,
+          "evaluator_sha256": "79f358209b759d1e8cdeb4a2c6c9a490291b5eb9921c64eeceaa87db038d2128"
+        },
+        {
+          "layout_id": "g1_bottle_03",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 10.054,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "lateral",
+              "estimated_xyz_m": [
+                0.5069,
+                0.1831,
+                1.4145
+              ],
+              "action": "sweep_forward",
+              "view_index": 0,
+              "start_s": 5.0,
+              "status": "success",
+              "end_s": 10.054
+            }
+          ],
+          "initial_blue_pixels": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "views": [
+            {
+              "view_pitch_rad": 0.44,
+              "start_s": 2.0,
+              "locked": true,
+              "frames": [
+                {
+                  "time_s": 2.8,
+                  "pitch_rad": -0.36237,
+                  "pixels": 1062,
+                  "bbox": [
+                    273,
+                    100,
+                    299,
+                    148
+                  ],
+                  "xyz_m": [
+                    0.50713,
+                    0.18312,
+                    1.41501
+                  ]
+                },
+                {
+                  "time_s": 2.9,
+                  "pitch_rad": -0.40904,
+                  "pixels": 958,
+                  "bbox": [
+                    285,
+                    108,
+                    310,
+                    154
+                  ],
+                  "xyz_m": [
+                    0.50692,
+                    0.18309,
+                    1.41449
+                  ]
+                },
+                {
+                  "time_s": 3.0,
+                  "pitch_rad": -0.43714,
+                  "pixels": 945,
+                  "bbox": [
+                    287,
+                    107,
+                    312,
+                    152
+                  ],
+                  "xyz_m": [
+                    0.50667,
+                    0.18316,
+                    1.41443
+                  ]
+                }
+              ],
+              "peak_command_rad": 0.44,
+              "ready_s": 5.0
+            }
+          ],
+          "support_height_m": 1.311683296840925,
+          "evaluator_sha256": "d49b71a77b789973301b4ff51d88ef58791d411c28f48d8f9072a4285d975744"
+        },
+        {
+          "layout_id": "g1_bottle_04",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 8.966,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "lateral",
+              "estimated_xyz_m": [
+                0.3644,
+                0.1537,
+                1.426
+              ],
+              "action": "sweep_side",
+              "view_index": 0,
+              "start_s": 5.0,
+              "status": "success",
+              "end_s": 8.966
+            }
+          ],
+          "initial_blue_pixels": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "views": [
+            {
+              "view_pitch_rad": 0.44,
+              "start_s": 2.0,
+              "locked": true,
+              "frames": [
+                {
+                  "time_s": 2.8,
+                  "pitch_rad": -0.36237,
+                  "pixels": 1316,
+                  "bbox": [
+                    264,
+                    34,
+                    295,
+                    87
+                  ],
+                  "xyz_m": [
+                    0.36456,
+                    0.15366,
+                    1.42624
+                  ]
+                },
+                {
+                  "time_s": 2.9,
+                  "pitch_rad": -0.40904,
+                  "pixels": 1126,
+                  "bbox": [
+                    277,
+                    46,
+                    306,
+                    96
+                  ],
+                  "xyz_m": [
+                    0.36436,
+                    0.15374,
+                    1.42603
+                  ]
+                },
+                {
+                  "time_s": 3.0,
+                  "pitch_rad": -0.43714,
+                  "pixels": 1044,
+                  "bbox": [
+                    279,
+                    43,
+                    307,
+                    90
+                  ],
+                  "xyz_m": [
+                    0.36401,
+                    0.15399,
+                    1.42598
+                  ]
+                }
+              ],
+              "peak_command_rad": 0.44,
+              "ready_s": 5.0
+            }
+          ],
+          "support_height_m": 1.312451146710253,
+          "evaluator_sha256": "ba59e4ff9b2a12cc8892a7ccbd3c0605897026b1becfe0d7d7b0ea430d2f4943"
+        },
+        {
+          "layout_id": "g1_bottle_05",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 9.84,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "lateral",
+              "estimated_xyz_m": [
+                0.436,
+                0.1141,
+                1.4475
+              ],
+              "action": "sweep_high",
+              "view_index": 0,
+              "start_s": 5.0,
+              "status": "success",
+              "end_s": 9.84
+            }
+          ],
+          "initial_blue_pixels": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "views": [
+            {
+              "view_pitch_rad": 0.44,
+              "start_s": 2.0,
+              "locked": true,
+              "frames": [
+                {
+                  "time_s": 2.8,
+                  "pitch_rad": -0.36237,
+                  "pixels": 1200,
+                  "bbox": [
+                    289,
+                    60,
+                    315,
+                    115
+                  ],
+                  "xyz_m": [
+                    0.43614,
+                    0.11414,
+                    1.44739
+                  ]
+                },
+                {
+                  "time_s": 2.9,
+                  "pitch_rad": -0.40904,
+                  "pixels": 1078,
+                  "bbox": [
+                    301,
+                    70,
+                    326,
+                    121
+                  ],
+                  "xyz_m": [
+                    0.43601,
+                    0.11402,
+                    1.44746
+                  ]
+                },
+                {
+                  "time_s": 3.0,
+                  "pitch_rad": -0.43714,
+                  "pixels": 1042,
+                  "bbox": [
+                    302,
+                    68,
+                    327,
+                    118
+                  ],
+                  "xyz_m": [
+                    0.43577,
+                    0.11414,
+                    1.4475
+                  ]
+                }
+              ],
+              "peak_command_rad": 0.44,
+              "ready_s": 5.0
+            }
+          ],
+          "support_height_m": 1.3267258926529608,
+          "evaluator_sha256": "b80365a0a7fd95af472255c1b944b7fa7947923a429b6c2d5f1af5dc968a9840"
+        },
+        {
+          "layout_id": "g1_bottle_06",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 9.992,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "central",
+              "estimated_xyz_m": [
+                0.4316,
+                -0.07,
+                1.4706
+              ],
+              "action": "sweep_forward",
+              "view_index": 0,
+              "start_s": 5.0,
+              "status": "success",
+              "end_s": 9.992
+            }
+          ],
+          "initial_blue_pixels": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "views": [
+            {
+              "view_pitch_rad": 0.49,
+              "start_s": 2.0,
+              "locked": true,
+              "frames": [
+                {
+                  "time_s": 2.8,
+                  "pitch_rad": -0.40493,
+                  "pixels": 1381,
+                  "bbox": [
+                    360,
+                    62,
+                    389,
+                    117
+                  ],
+                  "xyz_m": [
+                    0.43158,
+                    -0.07002,
+                    1.47057
+                  ]
+                },
+                {
+                  "time_s": 2.9,
+                  "pitch_rad": -0.45393,
+                  "pixels": 1352,
+                  "bbox": [
+                    364,
+                    66,
+                    394,
+                    120
+                  ],
+                  "xyz_m": [
+                    0.43156,
+                    -0.06993,
+                    1.47058
+                  ]
+                },
+                {
+                  "time_s": 3.0,
+                  "pitch_rad": -0.48435,
+                  "pixels": 1277,
+                  "bbox": [
+                    366,
+                    69,
+                    396,
+                    120
+                  ],
+                  "xyz_m": [
+                    0.43145,
+                    -0.07002,
+                    1.47051
+                  ]
+                }
+              ],
+              "peak_command_rad": 0.49,
+              "ready_s": 5.0
+            }
+          ],
+          "support_height_m": 1.3462427772177135,
+          "evaluator_sha256": "2cd6d5efc4c24afd1733c0e24c4398b6aace630b7350999f3299573c3dec220b"
+        },
+        {
+          "layout_id": "g1_bottle_07",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 8.616,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "lateral",
+              "estimated_xyz_m": [
+                0.3669,
+                -0.1576,
+                1.4273
+              ],
+              "action": "sweep_side",
+              "view_index": 0,
+              "start_s": 5.0,
+              "status": "success",
+              "end_s": 8.616
+            }
+          ],
+          "initial_blue_pixels": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "views": [
+            {
+              "view_pitch_rad": 0.49,
+              "start_s": 2.0,
+              "locked": true,
+              "frames": [
+                {
+                  "time_s": 2.8,
+                  "pitch_rad": -0.40493,
+                  "pixels": 1411,
+                  "bbox": [
+                    399,
+                    37,
+                    434,
+                    87
+                  ],
+                  "xyz_m": [
+                    0.36701,
+                    -0.15734,
+                    1.42735
+                  ]
+                },
+                {
+                  "time_s": 2.9,
+                  "pitch_rad": -0.45393,
+                  "pixels": 1395,
+                  "bbox": [
+                    404,
+                    38,
+                    441,
+                    88
+                  ],
+                  "xyz_m": [
+                    0.36687,
+                    -0.15755,
+                    1.42745
+                  ]
+                },
+                {
+                  "time_s": 3.0,
+                  "pitch_rad": -0.48435,
+                  "pixels": 1255,
+                  "bbox": [
+                    406,
+                    41,
+                    442,
+                    87
+                  ],
+                  "xyz_m": [
+                    0.36639,
+                    -0.15795,
+                    1.42701
+                  ]
+                }
+              ],
+              "peak_command_rad": 0.49,
+              "ready_s": 5.0
+            }
+          ],
+          "support_height_m": 1.32507406666831,
+          "evaluator_sha256": "eeb02cf45d67ef4018a459cbc74a0d02ca3840353c22efb8a78636e87c81e52a"
+        },
+        {
+          "layout_id": "g1_bottle_08",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 9.654,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "lateral",
+              "estimated_xyz_m": [
+                0.3834,
+                0.1327,
+                1.4294
+              ],
+              "action": "sweep_high",
+              "view_index": 0,
+              "start_s": 5.0,
+              "status": "success",
+              "end_s": 9.654
+            }
+          ],
+          "initial_blue_pixels": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "views": [
+            {
+              "view_pitch_rad": 0.49,
+              "start_s": 2.0,
+              "locked": true,
+              "frames": [
+                {
+                  "time_s": 2.8,
+                  "pitch_rad": -0.40493,
+                  "pixels": 1105,
+                  "bbox": [
+                    284,
+                    65,
+                    314,
+                    111
+                  ],
+                  "xyz_m": [
+                    0.38361,
+                    0.13268,
+                    1.42921
+                  ]
+                },
+                {
+                  "time_s": 2.9,
+                  "pitch_rad": -0.45393,
+                  "pixels": 1003,
+                  "bbox": [
+                    291,
+                    74,
+                    320,
+                    117
+                  ],
+                  "xyz_m": [
+                    0.38344,
+                    0.13268,
+                    1.4299
+                  ]
+                },
+                {
+                  "time_s": 3.0,
+                  "pitch_rad": -0.48435,
+                  "pixels": 926,
+                  "bbox": [
+                    292,
+                    75,
+                    321,
+                    115
+                  ],
+                  "xyz_m": [
+                    0.38327,
+                    0.13271,
+                    1.42943
+                  ]
+                }
+              ],
+              "peak_command_rad": 0.49,
+              "ready_s": 5.0
+            }
+          ],
+          "support_height_m": 1.3314983608951205,
+          "evaluator_sha256": "3482e4712ec0d66e9d1e55c81d1ca45dd6e7f63df44e697b9b0b7adaf7e262d2"
+        },
+        {
+          "layout_id": "g1_bottle_09",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 8.524,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "lateral",
+              "estimated_xyz_m": [
+                0.4259,
+                -0.1551,
+                1.4335
+              ],
+              "action": "sweep_forward",
+              "view_index": 0,
+              "start_s": 5.0,
+              "status": "success",
+              "end_s": 8.524
+            }
+          ],
+          "initial_blue_pixels": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "views": [
+            {
+              "view_pitch_rad": 0.38,
+              "start_s": 2.0,
+              "locked": true,
+              "frames": [
+                {
+                  "time_s": 2.8,
+                  "pitch_rad": -0.30817,
+                  "pixels": 1664,
+                  "bbox": [
+                    384,
+                    10,
+                    416,
+                    71
+                  ],
+                  "xyz_m": [
+                    0.42599,
+                    -0.1551,
+                    1.43363
+                  ]
+                },
+                {
+                  "time_s": 2.9,
+                  "pitch_rad": -0.35375,
+                  "pixels": 1587,
+                  "bbox": [
+                    397,
+                    21,
+                    430,
+                    79
+                  ],
+                  "xyz_m": [
+                    0.42587,
+                    -0.15509,
+                    1.43352
+                  ]
+                },
+                {
+                  "time_s": 3.0,
+                  "pitch_rad": -0.37703,
+                  "pixels": 1651,
+                  "bbox": [
+                    407,
+                    14,
+                    442,
+                    71
+                  ],
+                  "xyz_m": [
+                    0.42553,
+                    -0.15563,
+                    1.43352
+                  ]
+                }
+              ],
+              "peak_command_rad": 0.38,
+              "ready_s": 5.0
+            }
+          ],
+          "support_height_m": 1.3291689638445576,
+          "evaluator_sha256": "d13a1cd00adc9ef1971f59195e5cdec7100db61b545f71559fc26db438e6126f"
+        }
+      ],
+      "policy_after_round": {
+        "central": [
+          "sweep_forward",
+          "sweep_side",
+          "sweep_high"
+        ],
+        "lateral": [
+          "sweep_forward",
+          "sweep_side",
+          "sweep_high"
+        ],
+        "view_pitch_rad": 0.49
+      },
+      "api_usage": {
+        "prompt_tokens": 1904,
+        "completion_tokens": 121,
+        "total_tokens": 2025,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 1904,
+        "latency_s": 10.356581836007535,
+        "response_model": "deepseek-v4-pro",
+        "request_attempts": 1,
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "seed": 2026121302,
+      "episodes": [
+        {
+          "layout_id": "g1_bottle_00",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 19.724,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "lateral",
+              "estimated_xyz_m": [
+                0.505,
+                -0.155,
+                1.4206
+              ],
+              "action": "sweep_forward",
+              "view_index": 0,
+              "start_s": 5.0,
+              "status": "miss",
+              "end_s": 13.0
+            },
+            {
+              "region": "lateral",
+              "estimated_xyz_m": [
+                0.5052,
+                -0.1541,
+                1.4204
+              ],
+              "action": "sweep_side",
+              "view_index": 1,
+              "start_s": 16.0,
+              "status": "success",
+              "end_s": 19.724
+            }
+          ],
+          "initial_blue_pixels": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "views": [
+            {
+              "view_pitch_rad": 0.49,
+              "start_s": 2.0,
+              "locked": true,
+              "frames": [
+                {
+                  "time_s": 2.8,
+                  "pitch_rad": -0.40493,
+                  "pixels": 763,
+                  "bbox": [
+                    388,
+                    101,
+                    410,
+                    142
+                  ],
+                  "xyz_m": [
+                    0.50503,
+                    -0.15481,
+                    1.42058
+                  ]
+                },
+                {
+                  "time_s": 2.9,
+                  "pitch_rad": -0.45393,
+                  "pixels": 768,
+                  "bbox": [
+                    394,
+                    103,
+                    418,
+                    143
+                  ],
+                  "xyz_m": [
+                    0.50496,
+                    -0.15496,
+                    1.42116
+                  ]
+                },
+                {
+                  "time_s": 3.0,
+                  "pitch_rad": -0.48435,
+                  "pixels": 735,
+                  "bbox": [
+                    395,
+                    106,
+                    419,
+                    145
+                  ],
+                  "xyz_m": [
+                    0.50471,
+                    -0.15521,
+                    1.42052
+                  ]
+                }
+              ],
+              "peak_command_rad": 0.49,
+              "ready_s": 5.0
+            },
+            {
+              "view_pitch_rad": 0.49,
+              "start_s": 13.0,
+              "locked": true,
+              "frames": [
+                {
+                  "time_s": 13.8,
+                  "pitch_rad": -0.40339,
+                  "pixels": 797,
+                  "bbox": [
+                    393,
+                    98,
+                    416,
+                    139
+                  ],
+                  "xyz_m": [
+                    0.50532,
+                    -0.15399,
+                    1.42042
+                  ]
+                },
+                {
+                  "time_s": 13.9,
+                  "pitch_rad": -0.45192,
+                  "pixels": 807,
+                  "bbox": [
+                    402,
+                    100,
+                    426,
+                    140
+                  ],
+                  "xyz_m": [
+                    0.50521,
+                    -0.15406,
+                    1.42037
+                  ]
+                },
+                {
+                  "time_s": 14.0,
+                  "pitch_rad": -0.48466,
+                  "pixels": 798,
+                  "bbox": [
+                    408,
+                    100,
+                    433,
+                    139
+                  ],
+                  "xyz_m": [
+                    0.50482,
+                    -0.15447,
+                    1.42046
+                  ]
+                }
+              ],
+              "peak_command_rad": 0.49,
+              "ready_s": 16.0
+            }
+          ],
+          "support_height_m": 1.3336549046498316,
+          "evaluator_sha256": "c9055add4dd7e01694fb79038ecc16be71bf5480c449393144d3f628818a577f"
+        },
+        {
+          "layout_id": "g1_bottle_01",
+          "success": false,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 27.1,
+          "terminal": {
+            "left_support": false,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "lateral",
+              "estimated_xyz_m": [
+                0.3593,
+                0.1912,
+                1.4106
+              ],
+              "action": "sweep_forward",
+              "view_index": 0,
+              "start_s": 5.0,
+              "status": "miss",
+              "end_s": 12.4
+            },
+            {
+              "region": "lateral",
+              "estimated_xyz_m": [
+                0.3553,
+                0.1964,
+                1.4118
+              ],
+              "action": "sweep_side",
+              "view_index": 1,
+              "start_s": 15.5,
+              "status": "miss",
+              "end_s": 23.3
+            },
+            {
+              "status": "no_lock_or_terminated"
+            }
+          ],
+          "initial_blue_pixels": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "views": [
+            {
+              "view_pitch_rad": 0.49,
+              "start_s": 2.0,
+              "locked": true,
+              "frames": [
+                {
+                  "time_s": 2.8,
+                  "pitch_rad": -0.40493,
+                  "pixels": 1092,
+                  "bbox": [
+                    259,
+                    64,
+                    292,
+                    106
+                  ],
+                  "xyz_m": [
+                    0.3596,
+                    0.19116,
+                    1.4106
+                  ]
+                },
+                {
+                  "time_s": 2.9,
+                  "pitch_rad": -0.45393,
+                  "pixels": 961,
+                  "bbox": [
+                    266,
+                    75,
+                    298,
+                    114
+                  ],
+                  "xyz_m": [
+                    0.35932,
+                    0.1912,
+                    1.41057
+                  ]
+                },
+                {
+                  "time_s": 3.0,
+                  "pitch_rad": -0.48435,
+                  "pixels": 878,
+                  "bbox": [
+                    267,
+                    75,
+                    299,
+                    111
+                  ],
+                  "xyz_m": [
+                    0.35893,
+                    0.19202,
+                    1.41087
+                  ]
+                }
+              ],
+              "peak_command_rad": 0.49,
+              "ready_s": 5.0
+            },
+            {
+              "view_pitch_rad": 0.49,
+              "start_s": 12.4,
+              "locked": true,
+              "frames": [
+                {
+                  "time_s": 13.3,
+                  "pitch_rad": -0.44049,
+                  "pixels": 693,
+                  "bbox": [
+                    237,
+                    18,
+                    277,
+                    55
+                  ],
+                  "xyz_m": [
+                    0.35536,
+                    0.19612,
+                    1.41185
+                  ]
+                },
+                {
+                  "time_s": 13.4,
+                  "pitch_rad": -0.47027,
+                  "pixels": 579,
+                  "bbox": [
+                    244,
+                    33,
+                    282,
+                    67
+                  ],
+                  "xyz_m": [
+                    0.35527,
+                    0.19639,
+                    1.41184
+                  ]
+                },
+                {
+                  "time_s": 13.5,
+                  "pitch_rad": -0.48959,
+                  "pixels": 376,
+                  "bbox": [
+                    274,
+                    31,
+                    304,
+                    53
+                  ],
+                  "xyz_m": [
+                    0.35435,
+                    0.20047,
+                    1.41169
+                  ]
+                }
+              ],
+              "peak_command_rad": 0.49,
+              "ready_s": 15.5
+            },
+            {
+              "view_pitch_rad": 0.49,
+              "start_s": 23.3,
+              "locked": false,
+              "peak_command_rad": 0.49,
+              "ready_s": 27.1
+            }
+          ],
+          "support_height_m": 1.325595198755701,
+          "evaluator_sha256": "93343395efad0a2ad8bd2a54d569d06ea4f07a8fbb2f4d6b575fd2f21f7851e1"
+        },
+        {
+          "layout_id": "g1_bottle_02",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 9.1,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "central",
+              "estimated_xyz_m": [
+                0.4636,
+                0.0734,
+                1.4275
+              ],
+              "action": "sweep_forward",
+              "view_index": 0,
+              "start_s": 5.0,
+              "status": "rejected",
+              "reason": "Robot-only interpolated sweep path rejected: maximum self-penetration 0.0065m"
+            },
+            {
+              "region": "central",
+              "estimated_xyz_m": [
+                0.4636,
+                0.0734,
+                1.4275
+              ],
+              "action": "sweep_side",
+              "view_index": 0,
+              "start_s": 5.0,
+              "status": "success",
+              "end_s": 9.1
+            }
+          ],
+          "initial_blue_pixels": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "views": [
+            {
+              "view_pitch_rad": 0.49,
+              "start_s": 2.0,
+              "locked": true,
+              "frames": [
+                {
+                  "time_s": 2.8,
+                  "pitch_rad": -0.40493,
+                  "pixels": 853,
+                  "bbox": [
+                    312,
+                    95,
+                    337,
+                    135
+                  ],
+                  "xyz_m": [
+                    0.46383,
+                    0.07337,
+                    1.42726
+                  ]
+                },
+                {
+                  "time_s": 2.9,
+                  "pitch_rad": -0.45393,
+                  "pixels": 802,
+                  "bbox": [
+                    318,
+                    101,
+                    342,
+                    140
+                  ],
+                  "xyz_m": [
+                    0.46363,
+                    0.0733,
+                    1.42747
+                  ]
+                },
+                {
+                  "time_s": 3.0,
+                  "pitch_rad": -0.48435,
+                  "pixels": 766,
+                  "bbox": [
+                    319,
+                    103,
+                    343,
+                    140
+                  ],
+                  "xyz_m": [
+                    0.46354,
+                    0.07371,
+                    1.42762
+                  ]
+                }
+              ],
+              "peak_command_rad": 0.49,
+              "ready_s": 5.0
+            }
+          ],
+          "support_height_m": 1.3415895482197087,
+          "evaluator_sha256": "06c3bf320941c09be72da993fe03fbd09fbb3a719c9b4699757d4865a76cca98"
+        },
+        {
+          "layout_id": "g1_bottle_03",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 8.88,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "lateral",
+              "estimated_xyz_m": [
+                0.3676,
+                -0.1093,
+                1.4482
+              ],
+              "action": "sweep_forward",
+              "view_index": 0,
+              "start_s": 5.0,
+              "status": "success",
+              "end_s": 8.88
+            }
+          ],
+          "initial_blue_pixels": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "views": [
+            {
+              "view_pitch_rad": 0.49,
+              "start_s": 2.0,
+              "locked": true,
+              "frames": [
+                {
+                  "time_s": 2.8,
+                  "pitch_rad": -0.40493,
+                  "pixels": 1250,
+                  "bbox": [
+                    379,
+                    34,
+                    411,
+                    81
+                  ],
+                  "xyz_m": [
+                    0.36771,
+                    -0.10909,
+                    1.44815
+                  ]
+                },
+                {
+                  "time_s": 2.9,
+                  "pitch_rad": -0.45393,
+                  "pixels": 1207,
+                  "bbox": [
+                    383,
+                    37,
+                    416,
+                    84
+                  ],
+                  "xyz_m": [
+                    0.36763,
+                    -0.10931,
+                    1.44816
+                  ]
+                },
+                {
+                  "time_s": 3.0,
+                  "pitch_rad": -0.48435,
+                  "pixels": 1083,
+                  "bbox": [
+                    385,
+                    40,
+                    418,
+                    82
+                  ],
+                  "xyz_m": [
+                    0.36725,
+                    -0.10979,
+                    1.44812
+                  ]
+                }
+              ],
+              "peak_command_rad": 0.49,
+              "ready_s": 5.0
+            }
+          ],
+          "support_height_m": 1.3440056329397592,
+          "evaluator_sha256": "0144efb7df55ea113f17681fdf95cd652f97e042d263e37c191fe9d61f0a05d6"
+        },
+        {
+          "layout_id": "g1_bottle_04",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 9.598,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "lateral",
+              "estimated_xyz_m": [
+                0.3805,
+                0.1718,
+                1.4325
+              ],
+              "action": "sweep_forward",
+              "view_index": 0,
+              "start_s": 5.0,
+              "status": "success",
+              "end_s": 9.598
+            }
+          ],
+          "initial_blue_pixels": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "views": [
+            {
+              "view_pitch_rad": 0.49,
+              "start_s": 2.0,
+              "locked": true,
+              "frames": [
+                {
+                  "time_s": 2.8,
+                  "pitch_rad": -0.40493,
+                  "pixels": 1183,
+                  "bbox": [
+                    269,
+                    66,
+                    302,
+                    112
+                  ],
+                  "xyz_m": [
+                    0.38067,
+                    0.17179,
+                    1.43289
+                  ]
+                },
+                {
+                  "time_s": 2.9,
+                  "pitch_rad": -0.45393,
+                  "pixels": 1056,
+                  "bbox": [
+                    276,
+                    75,
+                    307,
+                    119
+                  ],
+                  "xyz_m": [
+                    0.38051,
+                    0.17161,
+                    1.43227
+                  ]
+                },
+                {
+                  "time_s": 3.0,
+                  "pitch_rad": -0.48435,
+                  "pixels": 983,
+                  "bbox": [
+                    277,
+                    77,
+                    309,
+                    117
+                  ],
+                  "xyz_m": [
+                    0.38016,
+                    0.17206,
+                    1.4325
+                  ]
+                }
+              ],
+              "peak_command_rad": 0.49,
+              "ready_s": 5.0
+            }
+          ],
+          "support_height_m": 1.334431688403596,
+          "evaluator_sha256": "ad340b015e8e1c6e489205a0b5cac1d9c7101c1f7fa46ddf576528b1ba63c438"
+        },
+        {
+          "layout_id": "g1_bottle_05",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 9.334,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "central",
+              "estimated_xyz_m": [
+                0.5016,
+                -0.0031,
+                1.4075
+              ],
+              "action": "sweep_forward",
+              "view_index": 0,
+              "start_s": 5.0,
+              "status": "success",
+              "end_s": 9.334
+            }
+          ],
+          "initial_blue_pixels": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "views": [
+            {
+              "view_pitch_rad": 0.49,
+              "start_s": 2.0,
+              "locked": true,
+              "frames": [
+                {
+                  "time_s": 2.8,
+                  "pitch_rad": -0.40493,
+                  "pixels": 1016,
+                  "bbox": [
+                    337,
+                    109,
+                    362,
+                    153
+                  ],
+                  "xyz_m": [
+                    0.50207,
+                    -0.0031,
+                    1.40749
+                  ]
+                },
+                {
+                  "time_s": 2.9,
+                  "pitch_rad": -0.45393,
+                  "pixels": 994,
+                  "bbox": [
+                    343,
+                    113,
+                    368,
+                    157
+                  ],
+                  "xyz_m": [
+                    0.50157,
+                    -0.00311,
+                    1.40808
+                  ]
+                },
+                {
+                  "time_s": 3.0,
+                  "pitch_rad": -0.48435,
+                  "pixels": 949,
+                  "bbox": [
+                    344,
+                    116,
+                    369,
+                    158
+                  ],
+                  "xyz_m": [
+                    0.50127,
+                    -0.00366,
+                    1.40722
+                  ]
+                }
+              ],
+              "peak_command_rad": 0.49,
+              "ready_s": 5.0
+            }
+          ],
+          "support_height_m": 1.316179316195974,
+          "evaluator_sha256": "5b89874c7b9bac87a1eaab73d574a3e1fdfa6d6dd7b356623dffc76252c18b78"
+        },
+        {
+          "layout_id": "g1_bottle_06",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 8.792,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "central",
+              "estimated_xyz_m": [
+                0.3686,
+                0.0863,
+                1.4442
+              ],
+              "action": "sweep_forward",
+              "view_index": 0,
+              "start_s": 5.0,
+              "status": "rejected",
+              "reason": "Robot-only interpolated sweep path rejected: maximum self-penetration 0.0752m"
+            },
+            {
+              "region": "central",
+              "estimated_xyz_m": [
+                0.3686,
+                0.0863,
+                1.4442
+              ],
+              "action": "sweep_side",
+              "view_index": 0,
+              "start_s": 5.0,
+              "status": "success",
+              "end_s": 8.792
+            }
+          ],
+          "initial_blue_pixels": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "views": [
+            {
+              "view_pitch_rad": 0.49,
+              "start_s": 2.0,
+              "locked": true,
+              "frames": [
+                {
+                  "time_s": 2.8,
+                  "pitch_rad": -0.40493,
+                  "pixels": 1166,
+                  "bbox": [
+                    301,
+                    50,
+                    329,
+                    101
+                  ],
+                  "xyz_m": [
+                    0.36871,
+                    0.08633,
+                    1.44421
+                  ]
+                },
+                {
+                  "time_s": 2.9,
+                  "pitch_rad": -0.45393,
+                  "pixels": 1066,
+                  "bbox": [
+                    307,
+                    58,
+                    333,
+                    107
+                  ],
+                  "xyz_m": [
+                    0.36864,
+                    0.08625,
+                    1.44388
+                  ]
+                },
+                {
+                  "time_s": 3.0,
+                  "pitch_rad": -0.48435,
+                  "pixels": 978,
+                  "bbox": [
+                    308,
+                    60,
+                    335,
+                    105
+                  ],
+                  "xyz_m": [
+                    0.36853,
+                    0.08646,
+                    1.44428
+                  ]
+                }
+              ],
+              "peak_command_rad": 0.49,
+              "ready_s": 5.0
+            }
+          ],
+          "support_height_m": 1.3237220910788328,
+          "evaluator_sha256": "2046b3cac23a39f58be79a9c74d511721956fdebcc853c4439b36085ac72dfbc"
+        },
+        {
+          "layout_id": "g1_bottle_07",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 8.622,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "central",
+              "estimated_xyz_m": [
+                0.3983,
+                -0.0131,
+                1.4331
+              ],
+              "action": "sweep_forward",
+              "view_index": 0,
+              "start_s": 5.0,
+              "status": "rejected",
+              "reason": "Robot-only interpolated sweep path rejected: maximum self-penetration 0.0091m"
+            },
+            {
+              "region": "central",
+              "estimated_xyz_m": [
+                0.3983,
+                -0.0131,
+                1.4331
+              ],
+              "action": "sweep_side",
+              "view_index": 0,
+              "start_s": 5.0,
+              "status": "success",
+              "end_s": 8.622
+            }
+          ],
+          "initial_blue_pixels": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "views": [
+            {
+              "view_pitch_rad": 0.49,
+              "start_s": 2.0,
+              "locked": true,
+              "frames": [
+                {
+                  "time_s": 2.8,
+                  "pitch_rad": -0.40493,
+                  "pixels": 1058,
+                  "bbox": [
+                    341,
+                    61,
+                    367,
+                    108
+                  ],
+                  "xyz_m": [
+                    0.39815,
+                    -0.01232,
+                    1.43295
+                  ]
+                },
+                {
+                  "time_s": 2.9,
+                  "pitch_rad": -0.45393,
+                  "pixels": 1018,
+                  "bbox": [
+                    346,
+                    67,
+                    372,
+                    112
+                  ],
+                  "xyz_m": [
+                    0.39852,
+                    -0.0131,
+                    1.43334
+                  ]
+                },
+                {
+                  "time_s": 3.0,
+                  "pitch_rad": -0.48435,
+                  "pixels": 923,
+                  "bbox": [
+                    348,
+                    69,
+                    373,
+                    111
+                  ],
+                  "xyz_m": [
+                    0.39834,
+                    -0.01402,
+                    1.43307
+                  ]
+                }
+              ],
+              "peak_command_rad": 0.49,
+              "ready_s": 5.0
+            }
+          ],
+          "support_height_m": 1.3299428839773577,
+          "evaluator_sha256": "1d34ecf21296b06d3b8edfe9823d766e4eae9892a548d8e5afde0cbee9076aa1"
+        },
+        {
+          "layout_id": "g1_bottle_08",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 9.466,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "lateral",
+              "estimated_xyz_m": [
+                0.4045,
+                0.1551,
+                1.4427
+              ],
+              "action": "sweep_forward",
+              "view_index": 0,
+              "start_s": 5.0,
+              "status": "success",
+              "end_s": 9.466
+            }
+          ],
+          "initial_blue_pixels": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "views": [
+            {
+              "view_pitch_rad": 0.49,
+              "start_s": 2.0,
+              "locked": true,
+              "frames": [
+                {
+                  "time_s": 2.8,
+                  "pitch_rad": -0.40493,
+                  "pixels": 723,
+                  "bbox": [
+                    283,
+                    72,
+                    306,
+                    110
+                  ],
+                  "xyz_m": [
+                    0.40461,
+                    0.15489,
+                    1.44267
+                  ]
+                },
+                {
+                  "time_s": 2.9,
+                  "pitch_rad": -0.45393,
+                  "pixels": 651,
+                  "bbox": [
+                    289,
+                    81,
+                    312,
+                    117
+                  ],
+                  "xyz_m": [
+                    0.40447,
+                    0.15508,
+                    1.44284
+                  ]
+                },
+                {
+                  "time_s": 3.0,
+                  "pitch_rad": -0.48435,
+                  "pixels": 600,
+                  "bbox": [
+                    290,
+                    83,
+                    313,
+                    116
+                  ],
+                  "xyz_m": [
+                    0.40427,
+                    0.15507,
+                    1.44262
+                  ]
+                }
+              ],
+              "peak_command_rad": 0.49,
+              "ready_s": 5.0
+            }
+          ],
+          "support_height_m": 1.3497751341767166,
+          "evaluator_sha256": "60f169faea270ff41c275aa295d196b461583c434d30931852415ffd19a7522b"
+        },
+        {
+          "layout_id": "g1_bottle_09",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 9.362,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "central",
+              "estimated_xyz_m": [
+                0.4868,
+                -0.0422,
+                1.4421
+              ],
+              "action": "sweep_forward",
+              "view_index": 0,
+              "start_s": 5.0,
+              "status": "success",
+              "end_s": 9.362
+            }
+          ],
+          "initial_blue_pixels": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "views": [
+            {
+              "view_pitch_rad": 0.49,
+              "start_s": 2.0,
+              "locked": true,
+              "frames": [
+                {
+                  "time_s": 2.8,
+                  "pitch_rad": -0.40493,
+                  "pixels": 1241,
+                  "bbox": [
+                    349,
+                    93,
+                    376,
+                    145
+                  ],
+                  "xyz_m": [
+                    0.4872,
+                    -0.04214,
+                    1.442
+                  ]
+                },
+                {
+                  "time_s": 2.9,
+                  "pitch_rad": -0.45393,
+                  "pixels": 1207,
+                  "bbox": [
+                    355,
+                    97,
+                    382,
+                    148
+                  ],
+                  "xyz_m": [
+                    0.48678,
+                    -0.04217,
+                    1.44209
+                  ]
+                },
+                {
+                  "time_s": 3.0,
+                  "pitch_rad": -0.48435,
+                  "pixels": 1156,
+                  "bbox": [
+                    356,
+                    100,
+                    383,
+                    148
+                  ],
+                  "xyz_m": [
+                    0.48665,
+                    -0.04225,
+                    1.44217
+                  ]
+                }
+              ],
+              "peak_command_rad": 0.49,
+              "ready_s": 5.0
+            }
+          ],
+          "support_height_m": 1.3278652120261194,
+          "evaluator_sha256": "63f57a9a5b98fa7ec8324848cf980aa3ca15e7bd634f3036ca00eaeae3f339ba"
+        }
+      ],
+      "policy_after_round": {
+        "central": [
+          "sweep_side",
+          "sweep_high",
+          "sweep_forward"
+        ],
+        "lateral": [
+          "sweep_side",
+          "sweep_forward",
+          "sweep_high"
+        ],
+        "view_pitch_rad": 0.49
+      },
+      "api_usage": {
+        "prompt_tokens": 3925,
+        "completion_tokens": 131,
+        "total_tokens": 4056,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 3925,
+        "latency_s": 6.063462472055107,
+        "response_model": "deepseek-v4-pro",
+        "request_attempts": 1,
+        "finish_reason": "stop"
+      }
+    }
+  ],
+  "evaluation": [
+    {
+      "layout_id": "g1_bottle_00",
+      "success": true,
+      "fall": false,
+      "invalid": false,
+      "physics_s": 8.848,
+      "terminal": {
+        "left_support": true,
+        "hand_contact": true
+      },
+      "steps": [
+        {
+          "region": "central",
+          "estimated_xyz_m": [
+            0.3789,
+            -0.0811,
+            1.4366
+          ],
+          "action": "sweep_side",
+          "view_index": 0,
+          "start_s": 5.0,
+          "status": "success",
+          "end_s": 8.848
+        }
+      ],
+      "initial_blue_pixels": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "views": [
+        {
+          "view_pitch_rad": 0.49,
+          "start_s": 2.0,
+          "locked": true,
+          "frames": [
+            {
+              "time_s": 2.8,
+              "pitch_rad": -0.40493,
+              "pixels": 1585,
+              "bbox": [
+                364,
+                45,
+                399,
+                99
+              ],
+              "xyz_m": [
+                0.37897,
+                -0.08096,
+                1.43684
+              ]
+            },
+            {
+              "time_s": 2.9,
+              "pitch_rad": -0.45393,
+              "pixels": 1540,
+              "bbox": [
+                369,
+                49,
+                405,
+                102
+              ],
+              "xyz_m": [
+                0.37894,
+                -0.08109,
+                1.4365
+              ]
+            },
+            {
+              "time_s": 3.0,
+              "pitch_rad": -0.48435,
+              "pixels": 1417,
+              "bbox": [
+                371,
+                52,
+                406,
+                101
+              ],
+              "xyz_m": [
+                0.37872,
+                -0.08121,
+                1.43655
+              ]
+            }
+          ],
+          "peak_command_rad": 0.49,
+          "ready_s": 5.0
+        }
+      ],
+      "support_height_m": 1.3295203386208352,
+      "evaluator_sha256": "262725d68648ab2a4e5c9e1f0f8bd6149bca6e306661a16bb11ad09d346b6163"
+    },
+    {
+      "layout_id": "g1_bottle_01",
+      "success": true,
+      "fall": false,
+      "invalid": false,
+      "physics_s": 9.402,
+      "terminal": {
+        "left_support": true,
+        "hand_contact": true
+      },
+      "steps": [
+        {
+          "region": "central",
+          "estimated_xyz_m": [
+            0.4523,
+            -0.01,
+            1.426
+          ],
+          "action": "sweep_side",
+          "view_index": 0,
+          "start_s": 5.0,
+          "status": "success",
+          "end_s": 9.402
+        }
+      ],
+      "initial_blue_pixels": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "views": [
+        {
+          "view_pitch_rad": 0.49,
+          "start_s": 2.0,
+          "locked": true,
+          "frames": [
+            {
+              "time_s": 2.8,
+              "pitch_rad": -0.40493,
+              "pixels": 1210,
+              "bbox": [
+                339,
+                87,
+                365,
+                139
+              ],
+              "xyz_m": [
+                0.45217,
+                -0.01095,
+                1.42571
+              ]
+            },
+            {
+              "time_s": 2.9,
+              "pitch_rad": -0.45393,
+              "pixels": 1185,
+              "bbox": [
+                345,
+                91,
+                371,
+                143
+              ],
+              "xyz_m": [
+                0.45242,
+                -0.01005,
+                1.42616
+              ]
+            },
+            {
+              "time_s": 3.0,
+              "pitch_rad": -0.48435,
+              "pixels": 1130,
+              "bbox": [
+                346,
+                94,
+                372,
+                143
+              ],
+              "xyz_m": [
+                0.45234,
+                -0.00975,
+                1.42595
+              ]
+            }
+          ],
+          "peak_command_rad": 0.49,
+          "ready_s": 5.0
+        }
+      ],
+      "support_height_m": 1.3115486048899339,
+      "evaluator_sha256": "71b87f3f0c9a43c9ff1b659dfbb54a49305126a58cd621b3debc910fb341d721"
+    },
+    {
+      "layout_id": "g1_bottle_02",
+      "success": true,
+      "fall": false,
+      "invalid": false,
+      "physics_s": 8.692,
+      "terminal": {
+        "left_support": true,
+        "hand_contact": true
+      },
+      "steps": [
+        {
+          "region": "central",
+          "estimated_xyz_m": [
+            0.4892,
+            0.0377,
+            1.4093
+          ],
+          "action": "sweep_side",
+          "view_index": 0,
+          "start_s": 5.0,
+          "status": "success",
+          "end_s": 8.692
+        }
+      ],
+      "initial_blue_pixels": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "views": [
+        {
+          "view_pitch_rad": 0.49,
+          "start_s": 2.0,
+          "locked": true,
+          "frames": [
+            {
+              "time_s": 2.8,
+              "pitch_rad": -0.40493,
+              "pixels": 721,
+              "bbox": [
+                326,
+                106,
+                346,
+                147
+              ],
+              "xyz_m": [
+                0.48898,
+                0.03794,
+                1.40933
+              ]
+            },
+            {
+              "time_s": 2.9,
+              "pitch_rad": -0.45393,
+              "pixels": 695,
+              "bbox": [
+                333,
+                111,
+                352,
+                151
+              ],
+              "xyz_m": [
+                0.48925,
+                0.03769,
+                1.40911
+              ]
+            },
+            {
+              "time_s": 3.0,
+              "pitch_rad": -0.48435,
+              "pixels": 670,
+              "bbox": [
+                333,
+                114,
+                353,
+                152
+              ],
+              "xyz_m": [
+                0.48918,
+                0.03735,
+                1.40964
+              ]
+            }
+          ],
+          "peak_command_rad": 0.49,
+          "ready_s": 5.0
+        }
+      ],
+      "support_height_m": 1.3204496469694451,
+      "evaluator_sha256": "fbb24fd839cb0d4730b00b14fb0211d3ce88a7fe64928659f5f35ceb8acc8e03"
+    },
+    {
+      "layout_id": "g1_bottle_03",
+      "success": true,
+      "fall": false,
+      "invalid": false,
+      "physics_s": 9.088,
+      "terminal": {
+        "left_support": true,
+        "hand_contact": true
+      },
+      "steps": [
+        {
+          "region": "lateral",
+          "estimated_xyz_m": [
+            0.3742,
+            0.1591,
+            1.4514
+          ],
+          "action": "sweep_side",
+          "view_index": 0,
+          "start_s": 5.0,
+          "status": "success",
+          "end_s": 9.088
+        }
+      ],
+      "initial_blue_pixels": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "views": [
+        {
+          "view_pitch_rad": 0.49,
+          "start_s": 2.0,
+          "locked": true,
+          "frames": [
+            {
+              "time_s": 2.8,
+              "pitch_rad": -0.40493,
+              "pixels": 996,
+              "bbox": [
+                275,
+                56,
+                304,
+                100
+              ],
+              "xyz_m": [
+                0.37442,
+                0.15904,
+                1.45189
+              ]
+            },
+            {
+              "time_s": 2.9,
+              "pitch_rad": -0.45393,
+              "pixels": 884,
+              "bbox": [
+                282,
+                66,
+                309,
+                108
+              ],
+              "xyz_m": [
+                0.37422,
+                0.15906,
+                1.45095
+              ]
+            },
+            {
+              "time_s": 3.0,
+              "pitch_rad": -0.48435,
+              "pixels": 810,
+              "bbox": [
+                283,
+                68,
+                311,
+                106
+              ],
+              "xyz_m": [
+                0.37398,
+                0.15942,
+                1.45145
+              ]
+            }
+          ],
+          "peak_command_rad": 0.49,
+          "ready_s": 5.0
+        }
+      ],
+      "support_height_m": 1.3457618176053727,
+      "evaluator_sha256": "bfd0ac410653070f9287e21ce54ecb1f68a0045ab475d15609e60d49d5072cd8"
+    },
+    {
+      "layout_id": "g1_bottle_04",
+      "success": true,
+      "fall": false,
+      "invalid": false,
+      "physics_s": 9.014,
+      "terminal": {
+        "left_support": true,
+        "hand_contact": true
+      },
+      "steps": [
+        {
+          "region": "lateral",
+          "estimated_xyz_m": [
+            0.3987,
+            -0.131,
+            1.4386
+          ],
+          "action": "sweep_side",
+          "view_index": 0,
+          "start_s": 5.0,
+          "status": "success",
+          "end_s": 9.014
+        }
+      ],
+      "initial_blue_pixels": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "views": [
+        {
+          "view_pitch_rad": 0.49,
+          "start_s": 2.0,
+          "locked": true,
+          "frames": [
+            {
+              "time_s": 2.8,
+              "pitch_rad": -0.40493,
+              "pixels": 1351,
+              "bbox": [
+                384,
+                52,
+                417,
+                102
+              ],
+              "xyz_m": [
+                0.3988,
+                -0.1308,
+                1.43853
+              ]
+            },
+            {
+              "time_s": 2.9,
+              "pitch_rad": -0.45393,
+              "pixels": 1324,
+              "bbox": [
+                389,
+                55,
+                424,
+                103
+              ],
+              "xyz_m": [
+                0.39869,
+                -0.13102,
+                1.43855
+              ]
+            },
+            {
+              "time_s": 3.0,
+              "pitch_rad": -0.48435,
+              "pixels": 1225,
+              "bbox": [
+                390,
+                58,
+                425,
+                103
+              ],
+              "xyz_m": [
+                0.39838,
+                -0.1314,
+                1.43878
+              ]
+            }
+          ],
+          "peak_command_rad": 0.49,
+          "ready_s": 5.0
+        }
+      ],
+      "support_height_m": 1.3383954955815636,
+      "evaluator_sha256": "9804ff061387e8329745caf7b1696373342ab21b3436ca5a671ecfe09e36a3b2"
+    },
+    {
+      "layout_id": "g1_bottle_05",
+      "success": true,
+      "fall": false,
+      "invalid": false,
+      "physics_s": 8.598,
+      "terminal": {
+        "left_support": true,
+        "hand_contact": true
+      },
+      "steps": [
+        {
+          "region": "lateral",
+          "estimated_xyz_m": [
+            0.3538,
+            -0.1802,
+            1.4239
+          ],
+          "action": "sweep_side",
+          "view_index": 0,
+          "start_s": 5.0,
+          "status": "success",
+          "end_s": 8.598
+        }
+      ],
+      "initial_blue_pixels": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "views": [
+        {
+          "view_pitch_rad": 0.49,
+          "start_s": 2.0,
+          "locked": true,
+          "frames": [
+            {
+              "time_s": 2.8,
+              "pitch_rad": -0.40493,
+              "pixels": 1524,
+              "bbox": [
+                407,
+                28,
+                451,
+                75
+              ],
+              "xyz_m": [
+                0.35389,
+                -0.17976,
+                1.42393
+              ]
+            },
+            {
+              "time_s": 2.9,
+              "pitch_rad": -0.45393,
+              "pixels": 1511,
+              "bbox": [
+                412,
+                28,
+                457,
+                75
+              ],
+              "xyz_m": [
+                0.35375,
+                -0.18015,
+                1.42347
+              ]
+            },
+            {
+              "time_s": 3.0,
+              "pitch_rad": -0.48435,
+              "pixels": 1339,
+              "bbox": [
+                414,
+                32,
+                459,
+                74
+              ],
+              "xyz_m": [
+                0.35313,
+                -0.18074,
+                1.4241
+              ]
+            }
+          ],
+          "peak_command_rad": 0.49,
+          "ready_s": 5.0
+        }
+      ],
+      "support_height_m": 1.3415891486417082,
+      "evaluator_sha256": "49226503803e81fed92437114e4689368af04c7c00838f27f8683ce3201db593"
+    },
+    {
+      "layout_id": "g1_bottle_06",
+      "success": true,
+      "fall": false,
+      "invalid": false,
+      "physics_s": 10.18,
+      "terminal": {
+        "left_support": true,
+        "hand_contact": true
+      },
+      "steps": [
+        {
+          "region": "lateral",
+          "estimated_xyz_m": [
+            0.4189,
+            -0.1808,
+            1.4686
+          ],
+          "action": "sweep_side",
+          "view_index": 0,
+          "start_s": 5.0,
+          "status": "rejected",
+          "reason": "Robot-only IK rejected align: palm error 0.0301m"
+        },
+        {
+          "region": "lateral",
+          "estimated_xyz_m": [
+            0.4189,
+            -0.1808,
+            1.4686
+          ],
+          "action": "sweep_forward",
+          "view_index": 0,
+          "start_s": 5.0,
+          "status": "success",
+          "end_s": 10.18
+        }
+      ],
+      "initial_blue_pixels": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "views": [
+        {
+          "view_pitch_rad": 0.49,
+          "start_s": 2.0,
+          "locked": true,
+          "frames": [
+            {
+              "time_s": 2.8,
+              "pitch_rad": -0.40493,
+              "pixels": 1368,
+              "bbox": [
+                402,
+                51,
+                434,
+                105
+              ],
+              "xyz_m": [
+                0.41905,
+                -0.18083,
+                1.46861
+              ]
+            },
+            {
+              "time_s": 2.9,
+              "pitch_rad": -0.45393,
+              "pixels": 1373,
+              "bbox": [
+                408,
+                52,
+                441,
+                105
+              ],
+              "xyz_m": [
+                0.41887,
+                -0.18084,
+                1.4683
+              ]
+            },
+            {
+              "time_s": 3.0,
+              "pitch_rad": -0.48435,
+              "pixels": 1282,
+              "bbox": [
+                409,
+                56,
+                443,
+                106
+              ],
+              "xyz_m": [
+                0.41853,
+                -0.181,
+                1.46862
+              ]
+            }
+          ],
+          "peak_command_rad": 0.49,
+          "ready_s": 5.0
+        }
+      ],
+      "support_height_m": 1.346028887554352,
+      "evaluator_sha256": "f27d04539525427bd67464072dc7e8116c60b7f3bfa3b4e45c258003d2c22d76"
+    },
+    {
+      "layout_id": "g1_bottle_07",
+      "success": true,
+      "fall": false,
+      "invalid": false,
+      "physics_s": 9.848,
+      "terminal": {
+        "left_support": true,
+        "hand_contact": true
+      },
+      "steps": [
+        {
+          "region": "lateral",
+          "estimated_xyz_m": [
+            0.5023,
+            0.1901,
+            1.4158
+          ],
+          "action": "sweep_side",
+          "view_index": 0,
+          "start_s": 5.0,
+          "status": "success",
+          "end_s": 9.848
+        }
+      ],
+      "initial_blue_pixels": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "views": [
+        {
+          "view_pitch_rad": 0.49,
+          "start_s": 2.0,
+          "locked": true,
+          "frames": [
+            {
+              "time_s": 2.8,
+              "pitch_rad": -0.40493,
+              "pixels": 871,
+              "bbox": [
+                279,
+                115,
+                305,
+                155
+              ],
+              "xyz_m": [
+                0.5025,
+                0.19008,
+                1.41578
+              ]
+            },
+            {
+              "time_s": 2.9,
+              "pitch_rad": -0.45393,
+              "pixels": 804,
+              "bbox": [
+                286,
+                122,
+                311,
+                161
+              ],
+              "xyz_m": [
+                0.50229,
+                0.19005,
+                1.41596
+              ]
+            },
+            {
+              "time_s": 3.0,
+              "pitch_rad": -0.48435,
+              "pixels": 781,
+              "bbox": [
+                286,
+                123,
+                312,
+                161
+              ],
+              "xyz_m": [
+                0.50215,
+                0.19014,
+                1.41556
+              ]
+            }
+          ],
+          "peak_command_rad": 0.49,
+          "ready_s": 5.0
+        }
+      ],
+      "support_height_m": 1.3280178935136633,
+      "evaluator_sha256": "3df6ce86cc43e6554dc6d1f1d0c902863bc0e2a2f84e11e533fa682f5abc4956"
+    },
+    {
+      "layout_id": "g1_bottle_08",
+      "success": true,
+      "fall": false,
+      "invalid": false,
+      "physics_s": 9.634,
+      "terminal": {
+        "left_support": true,
+        "hand_contact": true
+      },
+      "steps": [
+        {
+          "region": "lateral",
+          "estimated_xyz_m": [
+            0.4639,
+            0.1741,
+            1.4567
+          ],
+          "action": "sweep_side",
+          "view_index": 0,
+          "start_s": 5.0,
+          "status": "success",
+          "end_s": 9.634
+        }
+      ],
+      "initial_blue_pixels": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "views": [
+        {
+          "view_pitch_rad": 0.49,
+          "start_s": 2.0,
+          "locked": true,
+          "frames": [
+            {
+              "time_s": 2.8,
+              "pitch_rad": -0.40493,
+              "pixels": 1025,
+              "bbox": [
+                280,
+                92,
+                307,
+                137
+              ],
+              "xyz_m": [
+                0.46425,
+                0.17412,
+                1.45673
+              ]
+            },
+            {
+              "time_s": 2.9,
+              "pitch_rad": -0.45393,
+              "pixels": 941,
+              "bbox": [
+                287,
+                100,
+                313,
+                144
+              ],
+              "xyz_m": [
+                0.46394,
+                0.17402,
+                1.45699
+              ]
+            },
+            {
+              "time_s": 3.0,
+              "pitch_rad": -0.48435,
+              "pixels": 903,
+              "bbox": [
+                288,
+                101,
+                314,
+                144
+              ],
+              "xyz_m": [
+                0.46386,
+                0.17412,
+                1.45646
+              ]
+            }
+          ],
+          "peak_command_rad": 0.49,
+          "ready_s": 5.0
+        }
+      ],
+      "support_height_m": 1.3477049795641332,
+      "evaluator_sha256": "035dc47c3f6ab98ec92550d8dbe54834c1e85c1120cf263e489db73e84af49f9"
+    },
+    {
+      "layout_id": "g1_bottle_09",
+      "success": true,
+      "fall": false,
+      "invalid": false,
+      "physics_s": 8.944,
+      "terminal": {
+        "left_support": true,
+        "hand_contact": true
+      },
+      "steps": [
+        {
+          "region": "lateral",
+          "estimated_xyz_m": [
+            0.3919,
+            -0.1258,
+            1.4444
+          ],
+          "action": "sweep_side",
+          "view_index": 0,
+          "start_s": 5.0,
+          "status": "success",
+          "end_s": 8.944
+        }
+      ],
+      "initial_blue_pixels": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "views": [
+        {
+          "view_pitch_rad": 0.49,
+          "start_s": 2.0,
+          "locked": true,
+          "frames": [
+            {
+              "time_s": 2.8,
+              "pitch_rad": -0.40493,
+              "pixels": 1153,
+              "bbox": [
+                386,
+                48,
+                413,
+                99
+              ],
+              "xyz_m": [
+                0.39208,
+                -0.12557,
+                1.44479
+              ]
+            },
+            {
+              "time_s": 2.9,
+              "pitch_rad": -0.45393,
+              "pixels": 1126,
+              "bbox": [
+                390,
+                50,
+                419,
+                100
+              ],
+              "xyz_m": [
+                0.39194,
+                -0.12585,
+                1.44437
+              ]
+            },
+            {
+              "time_s": 3.0,
+              "pitch_rad": -0.48435,
+              "pixels": 1032,
+              "bbox": [
+                392,
+                54,
+                420,
+                99
+              ],
+              "xyz_m": [
+                0.39168,
+                -0.12603,
+                1.44445
+              ]
+            }
+          ],
+          "peak_command_rad": 0.49,
+          "ready_s": 5.0
+        }
+      ],
+      "support_height_m": 1.3285212474986299,
+      "evaluator_sha256": "c9ec722e7265fd1cd8a25d7cebe74b59c782176a520caa0ff1dc080c647641a9"
+    }
+  ],
+  "additional_check": {
+    "summary": {
+      "backend": "frozen",
+      "development_rounds": 0,
+      "policy_sha256": "004eb516a30cc7df7dd544c40b40a71876ba9a86b2d99c9ed4880d108b7c42f5",
+      "seed": 2026121401,
+      "episodes": 10,
+      "successes": 10,
+      "falls": 0,
+      "invalid": 0,
+      "mean_physics_s": 9.0694,
+      "setting": "high_ap",
+      "initially_hidden": 10,
+      "locked": 10
+    },
+    "episodes": [
+      {
+        "layout_id": "g1_bottle_00",
+        "success": true,
+        "fall": false,
+        "invalid": false,
+        "physics_s": 9.234,
+        "terminal": {
+          "left_support": true,
+          "hand_contact": true
+        },
+        "steps": [
+          {
+            "region": "lateral",
+            "estimated_xyz_m": [
+              0.3887,
+              0.2066,
+              1.4195
+            ],
+            "action": "sweep_side",
+            "view_index": 0,
+            "start_s": 5.0,
+            "status": "success",
+            "end_s": 9.234
+          }
+        ],
+        "initial_blue_pixels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "views": [
+          {
+            "view_pitch_rad": 0.49,
+            "start_s": 2.0,
+            "locked": true,
+            "frames": [
+              {
+                "time_s": 2.8,
+                "pitch_rad": -0.40493,
+                "pixels": 790,
+                "bbox": [
+                  262,
+                  76,
+                  288,
+                  114
+                ],
+                "xyz_m": [
+                  0.38888,
+                  0.20662,
+                  1.42023
+                ]
+              },
+              {
+                "time_s": 2.9,
+                "pitch_rad": -0.45393,
+                "pixels": 702,
+                "bbox": [
+                  269,
+                  86,
+                  294,
+                  122
+                ],
+                "xyz_m": [
+                  0.38874,
+                  0.20649,
+                  1.41945
+                ]
+              },
+              {
+                "time_s": 3.0,
+                "pitch_rad": -0.48435,
+                "pixels": 647,
+                "bbox": [
+                  270,
+                  87,
+                  295,
+                  120
+                ],
+                "xyz_m": [
+                  0.38837,
+                  0.20695,
+                  1.41909
+                ]
+              }
+            ],
+            "peak_command_rad": 0.49,
+            "ready_s": 5.0
+          }
+        ],
+        "support_height_m": 1.3306824055792061,
+        "evaluator_sha256": "dda6dc98a5345c025f9d940d839518612836921b86d0777748200386476a338a"
+      },
+      {
+        "layout_id": "g1_bottle_01",
+        "success": true,
+        "fall": false,
+        "invalid": false,
+        "physics_s": 9.956,
+        "terminal": {
+          "left_support": true,
+          "hand_contact": true
+        },
+        "steps": [
+          {
+            "region": "lateral",
+            "estimated_xyz_m": [
+              0.4857,
+              -0.2114,
+              1.4063
+            ],
+            "action": "sweep_side",
+            "view_index": 0,
+            "start_s": 5.0,
+            "status": "success",
+            "end_s": 9.956
+          }
+        ],
+        "initial_blue_pixels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "views": [
+          {
+            "view_pitch_rad": 0.49,
+            "start_s": 2.0,
+            "locked": true,
+            "frames": [
+              {
+                "time_s": 2.8,
+                "pitch_rad": -0.40493,
+                "pixels": 1014,
+                "bbox": [
+                  408,
+                  96,
+                  435,
+                  141
+                ],
+                "xyz_m": [
+                  0.48583,
+                  -0.21106,
+                  1.40633
+                ]
+              },
+              {
+                "time_s": 2.9,
+                "pitch_rad": -0.45393,
+                "pixels": 1042,
+                "bbox": [
+                  414,
+                  97,
+                  444,
+                  141
+                ],
+                "xyz_m": [
+                  0.48566,
+                  -0.21141,
+                  1.40626
+                ]
+              },
+              {
+                "time_s": 3.0,
+                "pitch_rad": -0.48435,
+                "pixels": 1003,
+                "bbox": [
+                  415,
+                  100,
+                  446,
+                  143
+                ],
+                "xyz_m": [
+                  0.48546,
+                  -0.21144,
+                  1.40681
+                ]
+              }
+            ],
+            "peak_command_rad": 0.49,
+            "ready_s": 5.0
+          }
+        ],
+        "support_height_m": 1.317472406317095,
+        "evaluator_sha256": "af12d000891b393322361e778ec8879fe6a0c2545503f16f1438c9a3950906cd"
+      },
+      {
+        "layout_id": "g1_bottle_02",
+        "success": true,
+        "fall": false,
+        "invalid": false,
+        "physics_s": 9.196,
+        "terminal": {
+          "left_support": true,
+          "hand_contact": true
+        },
+        "steps": [
+          {
+            "region": "central",
+            "estimated_xyz_m": [
+              0.3999,
+              -0.0123,
+              1.4425
+            ],
+            "action": "sweep_side",
+            "view_index": 0,
+            "start_s": 5.0,
+            "status": "success",
+            "end_s": 9.196
+          }
+        ],
+        "initial_blue_pixels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "views": [
+          {
+            "view_pitch_rad": 0.49,
+            "start_s": 2.0,
+            "locked": true,
+            "frames": [
+              {
+                "time_s": 2.8,
+                "pitch_rad": -0.40493,
+                "pixels": 1321,
+                "bbox": [
+                  339,
+                  59,
+                  367,
+                  113
+                ],
+                "xyz_m": [
+                  0.39984,
+                  -0.0123,
+                  1.4425
+                ]
+              },
+              {
+                "time_s": 2.9,
+                "pitch_rad": -0.45393,
+                "pixels": 1251,
+                "bbox": [
+                  345,
+                  64,
+                  372,
+                  117
+                ],
+                "xyz_m": [
+                  0.39991,
+                  -0.01229,
+                  1.44258
+                ]
+              },
+              {
+                "time_s": 3.0,
+                "pitch_rad": -0.48435,
+                "pixels": 1182,
+                "bbox": [
+                  346,
+                  67,
+                  374,
+                  116
+                ],
+                "xyz_m": [
+                  0.39991,
+                  -0.01186,
+                  1.4425
+                ]
+              }
+            ],
+            "peak_command_rad": 0.49,
+            "ready_s": 5.0
+          }
+        ],
+        "support_height_m": 1.3240527347943731,
+        "evaluator_sha256": "463d4d74c6444d0d5444d4f3600cc097201288173a8b9c59839ff75e0b684fc1"
+      },
+      {
+        "layout_id": "g1_bottle_03",
+        "success": true,
+        "fall": false,
+        "invalid": false,
+        "physics_s": 8.766,
+        "terminal": {
+          "left_support": true,
+          "hand_contact": true
+        },
+        "steps": [
+          {
+            "region": "central",
+            "estimated_xyz_m": [
+              0.4038,
+              -0.0278,
+              1.4625
+            ],
+            "action": "sweep_side",
+            "view_index": 0,
+            "start_s": 5.0,
+            "status": "success",
+            "end_s": 8.766
+          }
+        ],
+        "initial_blue_pixels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "views": [
+          {
+            "view_pitch_rad": 0.49,
+            "start_s": 2.0,
+            "locked": true,
+            "frames": [
+              {
+                "time_s": 2.8,
+                "pitch_rad": -0.40493,
+                "pixels": 1013,
+                "bbox": [
+                  348,
+                  54,
+                  371,
+                  104
+                ],
+                "xyz_m": [
+                  0.4039,
+                  -0.0281,
+                  1.46269
+                ]
+              },
+              {
+                "time_s": 2.9,
+                "pitch_rad": -0.45393,
+                "pixels": 955,
+                "bbox": [
+                  353,
+                  59,
+                  376,
+                  107
+                ],
+                "xyz_m": [
+                  0.40382,
+                  -0.02778,
+                  1.46249
+                ]
+              },
+              {
+                "time_s": 3.0,
+                "pitch_rad": -0.48435,
+                "pixels": 893,
+                "bbox": [
+                  354,
+                  62,
+                  377,
+                  107
+                ],
+                "xyz_m": [
+                  0.40382,
+                  -0.02767,
+                  1.46245
+                ]
+              }
+            ],
+            "peak_command_rad": 0.49,
+            "ready_s": 5.0
+          }
+        ],
+        "support_height_m": 1.3417259447836696,
+        "evaluator_sha256": "68996f63554b7ed4447cca6a3e4319435e2ac79acd7674fdca0118a00e949e86"
+      },
+      {
+        "layout_id": "g1_bottle_04",
+        "success": true,
+        "fall": false,
+        "invalid": false,
+        "physics_s": 8.824,
+        "terminal": {
+          "left_support": true,
+          "hand_contact": true
+        },
+        "steps": [
+          {
+            "region": "central",
+            "estimated_xyz_m": [
+              0.4884,
+              -0.0797,
+              1.4296
+            ],
+            "action": "sweep_side",
+            "view_index": 0,
+            "start_s": 5.0,
+            "status": "success",
+            "end_s": 8.824
+          }
+        ],
+        "initial_blue_pixels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "views": [
+          {
+            "view_pitch_rad": 0.49,
+            "start_s": 2.0,
+            "locked": true,
+            "frames": [
+              {
+                "time_s": 2.8,
+                "pitch_rad": -0.40493,
+                "pixels": 883,
+                "bbox": [
+                  365,
+                  96,
+                  385,
+                  144
+                ],
+                "xyz_m": [
+                  0.48854,
+                  -0.07976,
+                  1.42953
+                ]
+              },
+              {
+                "time_s": 2.9,
+                "pitch_rad": -0.45393,
+                "pixels": 876,
+                "bbox": [
+                  370,
+                  99,
+                  392,
+                  146
+                ],
+                "xyz_m": [
+                  0.48835,
+                  -0.0796,
+                  1.42958
+                ]
+              },
+              {
+                "time_s": 3.0,
+                "pitch_rad": -0.48435,
+                "pixels": 838,
+                "bbox": [
+                  371,
+                  102,
+                  393,
+                  147
+                ],
+                "xyz_m": [
+                  0.48822,
+                  -0.07974,
+                  1.42966
+                ]
+              }
+            ],
+            "peak_command_rad": 0.49,
+            "ready_s": 5.0
+          }
+        ],
+        "support_height_m": 1.3174776202051484,
+        "evaluator_sha256": "49f6626839496ad3d3d2efedf2a1c4cfe7ae63b6a0ba07bb4a0b397335f2ec73"
+      },
+      {
+        "layout_id": "g1_bottle_05",
+        "success": true,
+        "fall": false,
+        "invalid": false,
+        "physics_s": 8.878,
+        "terminal": {
+          "left_support": true,
+          "hand_contact": true
+        },
+        "steps": [
+          {
+            "region": "central",
+            "estimated_xyz_m": [
+              0.4301,
+              -0.0226,
+              1.4268
+            ],
+            "action": "sweep_side",
+            "view_index": 0,
+            "start_s": 5.0,
+            "status": "success",
+            "end_s": 8.878
+          }
+        ],
+        "initial_blue_pixels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "views": [
+          {
+            "view_pitch_rad": 0.49,
+            "start_s": 2.0,
+            "locked": true,
+            "frames": [
+              {
+                "time_s": 2.8,
+                "pitch_rad": -0.40493,
+                "pixels": 1096,
+                "bbox": [
+                  345,
+                  77,
+                  368,
+                  129
+                ],
+                "xyz_m": [
+                  0.43037,
+                  -0.02166,
+                  1.4268
+                ]
+              },
+              {
+                "time_s": 2.9,
+                "pitch_rad": -0.45393,
+                "pixels": 1032,
+                "bbox": [
+                  351,
+                  82,
+                  374,
+                  132
+                ],
+                "xyz_m": [
+                  0.4301,
+                  -0.02261,
+                  1.42682
+                ]
+              },
+              {
+                "time_s": 3.0,
+                "pitch_rad": -0.48435,
+                "pixels": 979,
+                "bbox": [
+                  352,
+                  84,
+                  375,
+                  131
+                ],
+                "xyz_m": [
+                  0.42978,
+                  -0.02268,
+                  1.42732
+                ]
+              }
+            ],
+            "peak_command_rad": 0.49,
+            "ready_s": 5.0
+          }
+        ],
+        "support_height_m": 1.3121415399863154,
+        "evaluator_sha256": "968d3d4ec0a6a273add953201d616b85fc7f672ccf592fd65b79da67d428c29d"
+      },
+      {
+        "layout_id": "g1_bottle_06",
+        "success": true,
+        "fall": false,
+        "invalid": false,
+        "physics_s": 9.248,
+        "terminal": {
+          "left_support": true,
+          "hand_contact": true
+        },
+        "steps": [
+          {
+            "region": "lateral",
+            "estimated_xyz_m": [
+              0.377,
+              0.1609,
+              1.4504
+            ],
+            "action": "sweep_side",
+            "view_index": 0,
+            "start_s": 5.0,
+            "status": "success",
+            "end_s": 9.248
+          }
+        ],
+        "initial_blue_pixels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "views": [
+          {
+            "view_pitch_rad": 0.49,
+            "start_s": 2.0,
+            "locked": true,
+            "frames": [
+              {
+                "time_s": 2.8,
+                "pitch_rad": -0.40493,
+                "pixels": 870,
+                "bbox": [
+                  277,
+                  58,
+                  302,
+                  102
+                ],
+                "xyz_m": [
+                  0.37726,
+                  0.16094,
+                  1.45026
+                ]
+              },
+              {
+                "time_s": 2.9,
+                "pitch_rad": -0.45393,
+                "pixels": 780,
+                "bbox": [
+                  284,
+                  68,
+                  307,
+                  110
+                ],
+                "xyz_m": [
+                  0.37705,
+                  0.16059,
+                  1.45055
+                ]
+              },
+              {
+                "time_s": 3.0,
+                "pitch_rad": -0.48435,
+                "pixels": 708,
+                "bbox": [
+                  285,
+                  70,
+                  309,
+                  108
+                ],
+                "xyz_m": [
+                  0.37682,
+                  0.16098,
+                  1.45045
+                ]
+              }
+            ],
+            "peak_command_rad": 0.49,
+            "ready_s": 5.0
+          }
+        ],
+        "support_height_m": 1.337415141508106,
+        "evaluator_sha256": "099ad5a3224abeba27e4352869dbceda1ca99a29e6a78937cb63a01b74f33a5e"
+      },
+      {
+        "layout_id": "g1_bottle_07",
+        "success": true,
+        "fall": false,
+        "invalid": false,
+        "physics_s": 9.192,
+        "terminal": {
+          "left_support": true,
+          "hand_contact": true
+        },
+        "steps": [
+          {
+            "region": "central",
+            "estimated_xyz_m": [
+              0.3847,
+              -0.0199,
+              1.4518
+            ],
+            "action": "sweep_side",
+            "view_index": 0,
+            "start_s": 5.0,
+            "status": "success",
+            "end_s": 9.192
+          }
+        ],
+        "initial_blue_pixels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "views": [
+          {
+            "view_pitch_rad": 0.49,
+            "start_s": 2.0,
+            "locked": true,
+            "frames": [
+              {
+                "time_s": 2.8,
+                "pitch_rad": -0.40493,
+                "pixels": 957,
+                "bbox": [
+                  344,
+                  48,
+                  369,
+                  92
+                ],
+                "xyz_m": [
+                  0.3847,
+                  -0.01951,
+                  1.45178
+                ]
+              },
+              {
+                "time_s": 2.9,
+                "pitch_rad": -0.45393,
+                "pixels": 892,
+                "bbox": [
+                  349,
+                  54,
+                  374,
+                  96
+                ],
+                "xyz_m": [
+                  0.38476,
+                  -0.02001,
+                  1.45147
+                ]
+              },
+              {
+                "time_s": 3.0,
+                "pitch_rad": -0.48435,
+                "pixels": 797,
+                "bbox": [
+                  350,
+                  57,
+                  375,
+                  95
+                ],
+                "xyz_m": [
+                  0.38458,
+                  -0.0199,
+                  1.45176
+                ]
+              }
+            ],
+            "peak_command_rad": 0.49,
+            "ready_s": 5.0
+          }
+        ],
+        "support_height_m": 1.349174291225828,
+        "evaluator_sha256": "d558a5d2dc0cae3446dc3b7e1b6a72e884bf3e3ece613702e026ec0dd33abebe"
+      },
+      {
+        "layout_id": "g1_bottle_08",
+        "success": true,
+        "fall": false,
+        "invalid": false,
+        "physics_s": 8.826,
+        "terminal": {
+          "left_support": true,
+          "hand_contact": true
+        },
+        "steps": [
+          {
+            "region": "central",
+            "estimated_xyz_m": [
+              0.5064,
+              0.0763,
+              1.4317
+            ],
+            "action": "sweep_side",
+            "view_index": 0,
+            "start_s": 5.0,
+            "status": "success",
+            "end_s": 8.826
+          }
+        ],
+        "initial_blue_pixels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "views": [
+          {
+            "view_pitch_rad": 0.49,
+            "start_s": 2.0,
+            "locked": true,
+            "frames": [
+              {
+                "time_s": 2.8,
+                "pitch_rad": -0.40493,
+                "pixels": 760,
+                "bbox": [
+                  316,
+                  107,
+                  334,
+                  154
+                ],
+                "xyz_m": [
+                  0.50651,
+                  0.07637,
+                  1.43168
+                ]
+              },
+              {
+                "time_s": 2.9,
+                "pitch_rad": -0.45393,
+                "pixels": 724,
+                "bbox": [
+                  322,
+                  113,
+                  340,
+                  158
+                ],
+                "xyz_m": [
+                  0.50641,
+                  0.07615,
+                  1.43173
+                ]
+              },
+              {
+                "time_s": 3.0,
+                "pitch_rad": -0.48435,
+                "pixels": 702,
+                "bbox": [
+                  323,
+                  115,
+                  341,
+                  159
+                ],
+                "xyz_m": [
+                  0.50629,
+                  0.0763,
+                  1.43149
+                ]
+              }
+            ],
+            "peak_command_rad": 0.49,
+            "ready_s": 5.0
+          }
+        ],
+        "support_height_m": 1.3161091535863494,
+        "evaluator_sha256": "7f6c7d01edd7e78e86c2b2c246fdf487ec45539344a78cbba35841a57557ff3a"
+      },
+      {
+        "layout_id": "g1_bottle_09",
+        "success": true,
+        "fall": false,
+        "invalid": false,
+        "physics_s": 8.574,
+        "terminal": {
+          "left_support": true,
+          "hand_contact": true
+        },
+        "steps": [
+          {
+            "region": "central",
+            "estimated_xyz_m": [
+              0.3688,
+              0.0663,
+              1.438
+            ],
+            "action": "sweep_side",
+            "view_index": 0,
+            "start_s": 5.0,
+            "status": "success",
+            "end_s": 8.574
+          }
+        ],
+        "initial_blue_pixels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "views": [
+          {
+            "view_pitch_rad": 0.49,
+            "start_s": 2.0,
+            "locked": true,
+            "frames": [
+              {
+                "time_s": 2.8,
+                "pitch_rad": -0.40493,
+                "pixels": 1400,
+                "bbox": [
+                  307,
+                  50,
+                  337,
+                  105
+                ],
+                "xyz_m": [
+                  0.36891,
+                  0.0663,
+                  1.43754
+                ]
+              },
+              {
+                "time_s": 2.9,
+                "pitch_rad": -0.45393,
+                "pixels": 1294,
+                "bbox": [
+                  313,
+                  58,
+                  342,
+                  110
+                ],
+                "xyz_m": [
+                  0.36877,
+                  0.0659,
+                  1.43817
+                ]
+              },
+              {
+                "time_s": 3.0,
+                "pitch_rad": -0.48435,
+                "pixels": 1180,
+                "bbox": [
+                  314,
+                  60,
+                  344,
+                  108
+                ],
+                "xyz_m": [
+                  0.36858,
+                  0.06629,
+                  1.43803
+                ]
+              }
+            ],
+            "peak_command_rad": 0.49,
+            "ready_s": 5.0
+          }
+        ],
+        "support_height_m": 1.3174554053323462,
+        "evaluator_sha256": "5b89c236b36479a28a49ba743252aaf571d721fcaf1a7fde1931ce2d8fbcfbbc"
+      }
+    ]
+  },
+  "earlier_fixed_view_timing": {
+    "backend": "deepseek",
+    "development_rounds": 2,
+    "policy_sha256": "6c17233ce0a471068ad8a7548a72fde36e5899cf2a41020e59dce3b0f2128235",
+    "seed": 2026111601,
+    "episodes": 10,
+    "successes": 6,
+    "falls": 0,
+    "invalid": 0,
+    "mean_physics_s": 9.7048,
+    "setting": "high_ap",
+    "initially_hidden": 10,
+    "locked": 6
+  }
+}

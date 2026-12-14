@@ -1,0 +1,13 @@
+{
+  "central": [
+    "sweep_side",
+    "sweep_high",
+    "sweep_forward"
+  ],
+  "lateral": [
+    "sweep_side",
+    "sweep_forward",
+    "sweep_high"
+  ],
+  "view_pitch_rad": 0.49
+}

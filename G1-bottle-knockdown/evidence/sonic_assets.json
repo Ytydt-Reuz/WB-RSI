@@ -1,0 +1,32 @@
+{
+  "model_encoder.onnx": {
+    "url": "https://huggingface.co/nvidia/GEAR-SONIC/resolve/6733128a3d8a523b1418b06bca3cdf61c8b0987f/model_encoder.onnx",
+    "bytes": 50100513,
+    "sha256": "013ab0287236aa2721e13f1e936d699db982302d0de0bfcdae76d5c3245362d3"
+  },
+  "model_decoder.onnx": {
+    "url": "https://huggingface.co/nvidia/GEAR-SONIC/resolve/6733128a3d8a523b1418b06bca3cdf61c8b0987f/model_decoder.onnx",
+    "bytes": 40900688,
+    "sha256": "c7241a123eaa36b5d64bad19540efde93cac1ad443bd4572fd12ca99898118ed"
+  },
+  "observation_config.yaml": {
+    "url": "https://huggingface.co/nvidia/GEAR-SONIC/resolve/6733128a3d8a523b1418b06bca3cdf61c8b0987f/observation_config.yaml",
+    "bytes": 2336,
+    "sha256": "466d05947c78af6c76388adfb86e3a2a77b2a1d921a64883ed3d085ebf58de1b"
+  },
+  "LICENSE": {
+    "url": "https://huggingface.co/nvidia/GEAR-SONIC/resolve/6733128a3d8a523b1418b06bca3cdf61c8b0987f/LICENSE",
+    "bytes": 8886,
+    "sha256": "24ab66be50d1aca4fc5e029ef76ce4ceaac6557ea21665caf4b140695a76ffee"
+  },
+  "action_provider_sonic.py": {
+    "url": "https://raw.githubusercontent.com/William-wAng618/HumanoidArena/68479287a784a69be9ce6ad739311d2f11f75ef9/isaaclab_twist2_g1/action_provider/action_provider_sonic.py",
+    "bytes": 279622,
+    "sha256": "701b75f0effec0c28c215a813a10d70db0a33dbf01000c7f1c142d6a8a60568c"
+  },
+  "policy_parameters.hpp": {
+    "url": "https://raw.githubusercontent.com/NVlabs/GR00T-WholeBodyControl/7f151314d4d1606544bf249d2a7a1cb754c64582/gear_sonic_deploy/src/g1/g1_deploy_onnx_ref/include/policy_parameters.hpp",
+    "bytes": 11868,
+    "sha256": "b9332adf07c2c9b75c9b1e0756e57c7a1c2a890d8bb0aa53c3f1905fb739b791"
+  }
+}

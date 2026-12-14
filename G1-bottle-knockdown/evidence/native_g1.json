@@ -1,0 +1,27 @@
+{
+  "layout": {
+    "layout_id": "g1_bottle_03",
+    "split": "formal",
+    "task": "bottle",
+    "target_xy": [
+      0.37527768006766676,
+      0.1553525287385046
+    ],
+    "object_width": 0.06777168594565103,
+    "object_height": 0.2073656090931334,
+    "object_mass": 0.12995227163451817,
+    "friction": 0.7885148827107544,
+    "support_height": 1.0630472704214908,
+    "goal_xy": [
+      0.6,
+      0.0
+    ]
+  },
+  "action": "sweep_forward",
+  "success": true,
+  "physics_s": 5.723999999999592,
+  "model_calls": 6,
+  "agent_calls": 0,
+  "checkpoint_sha256": "f39171e7b8ee49ad4f67124682afd48e8123830235c3734557350bf846e3b560",
+  "checkpoint_step": 1800
+}

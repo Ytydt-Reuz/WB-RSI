@@ -1,0 +1,12 @@
+{
+  "central": [
+    "sweep_forward",
+    "sweep_side",
+    "sweep_high"
+  ],
+  "lateral": [
+    "sweep_side",
+    "sweep_forward",
+    "sweep_high"
+  ]
+}

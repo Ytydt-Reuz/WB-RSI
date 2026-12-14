@@ -1,0 +1,176 @@
+{
+  "skill_id": "learned_7d59b33b856e849d",
+  "name": "complete_box_transport_to_table",
+  "description": "Full sequence from initial observation through verified placement and release on table; task_complete_verified true.",
+  "level": "full_task",
+  "program": [
+    {
+      "name": "forward_step",
+      "parameters": {}
+    },
+    {
+      "name": "forward_step",
+      "parameters": {}
+    },
+    {
+      "name": "prepare_box_hug",
+      "parameters": {}
+    },
+    {
+      "name": "hug_box",
+      "parameters": {}
+    },
+    {
+      "name": "tighten_box_grip",
+      "parameters": {
+        "step_m": 0.005,
+        "steps": 2
+      }
+    },
+    {
+      "name": "body_motion",
+      "parameters": {
+        "mode": 0,
+        "preserve_arms": true,
+        "hold_s": 3
+      }
+    },
+    {
+      "name": "upright_carry",
+      "parameters": {}
+    },
+    {
+      "name": "forward_step",
+      "parameters": {}
+    },
+    {
+      "name": "forward_step",
+      "parameters": {}
+    },
+    {
+      "name": "forward_step",
+      "parameters": {}
+    },
+    {
+      "name": "forward_step",
+      "parameters": {}
+    },
+    {
+      "name": "forward_step",
+      "parameters": {}
+    },
+    {
+      "name": "forward_step",
+      "parameters": {}
+    },
+    {
+      "name": "forward_step",
+      "parameters": {}
+    },
+    {
+      "name": "forward_step",
+      "parameters": {}
+    },
+    {
+      "name": "forward_step",
+      "parameters": {}
+    },
+    {
+      "name": "forward_step",
+      "parameters": {}
+    },
+    {
+      "name": "forward_step",
+      "parameters": {}
+    },
+    {
+      "name": "place_box_on_table",
+      "parameters": {}
+    }
+  ],
+  "initiation": {
+    "root_xyz_m": [
+      0.003296667808277984,
+      -0.002159533268729547,
+      0.7656699840690284
+    ],
+    "body_q": [
+      -0.2864340792935538,
+      0.010442007971633518,
+      0.014816113442286744,
+      0.5606886680309727,
+      -0.28483206802926403,
+      -0.013220013928894835,
+      -0.2986888926947077,
+      -0.037207062297048274,
+      -0.003185681248118208,
+      0.5830011100806899,
+      -0.29507801389401933,
+      0.023117012378151076,
+      -0.019691266710203142,
+      -0.002346217619032256,
+      0.010849082594134016,
+      0.188287034120838,
+      0.2554960888231813,
+      -0.017096583307142366,
+      0.577620613605451,
+      -0.060366321930362864,
+      -0.057439892840207944,
+      -0.037696221886031174,
+      0.17473187090166192,
+      -0.26492665967687873,
+      0.05949864417734449,
+      0.5778842455670982,
+      0.04401440541602637,
+      -0.03795566967168928,
+      -0.012451538938901047
+    ],
+    "both_feet_loaded": true,
+    "prepared": false,
+    "hugged": false
+  },
+  "evidence_episodes": [
+    -3,
+    -2,
+    -1,
+    0
+  ],
+  "source_segments": [
+    {
+      "episode": -3,
+      "start_action": 0,
+      "end_action": 19,
+      "original_round": 3
+    },
+    {
+      "episode": -2,
+      "start_action": 0,
+      "end_action": 19,
+      "original_round": 7
+    },
+    {
+      "episode": -1,
+      "start_action": 0,
+      "end_action": 19,
+      "original_round": 10
+    },
+    {
+      "episode": 0,
+      "start_action": 0,
+      "end_action": 19,
+      "original_round": 11
+    }
+  ],
+  "verified": true,
+  "distilled_by": "deepseek-v4-pro",
+  "completion": "released placement and settled tabletop goal",
+  "failure": "Any rejected command, incompatible start, fall, or unmet postcondition",
+  "initiation_target": {
+    "visible": true,
+    "surface_position": [
+      0.6411793541018973,
+      0.004521758124116052,
+      0.22387997325443437
+    ]
+  }
+}

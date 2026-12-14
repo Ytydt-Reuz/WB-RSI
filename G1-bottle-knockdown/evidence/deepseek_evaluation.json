@@ -1,0 +1,917 @@
+{
+  "summary": {
+    "backend": "deepseek",
+    "development_rounds": 2,
+    "policy_sha256": "6e3d565d934c3fb60cb01998ba901d67f92b43390cc9e18466b07b27badf2373",
+    "seed": 2026111601,
+    "episodes": 10,
+    "successes": 10,
+    "falls": 0,
+    "invalid": 0,
+    "mean_physics_s": 5.4112
+  },
+  "development": [
+    {
+      "seed": 2026121301,
+      "episodes": [
+        {
+          "layout_id": "g1_bottle_00",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 5.548,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "lateral",
+              "estimated_xyz_m": [
+                0.4394,
+                -0.1709,
+                1.1038
+              ],
+              "action": "sweep_forward",
+              "status": "success",
+              "end_s": 5.548
+            }
+          ],
+          "evaluator_sha256": "4ea587a205dab5c8b8840555e6b51bf24cc6b91cd13529d7258d58b48ab24d83"
+        },
+        {
+          "layout_id": "g1_bottle_01",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 5.68,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "lateral",
+              "estimated_xyz_m": [
+                0.4557,
+                -0.1695,
+                1.1387
+              ],
+              "action": "sweep_side",
+              "status": "success",
+              "end_s": 5.68
+            }
+          ],
+          "evaluator_sha256": "bc43687836b4744f23c8aaa3910d9b9af5a94b2209e2ad729c559918c9083dc0"
+        },
+        {
+          "layout_id": "g1_bottle_02",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 6.108,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "lateral",
+              "estimated_xyz_m": [
+                0.5092,
+                0.151,
+                1.0944
+              ],
+              "action": "sweep_high",
+              "status": "success",
+              "end_s": 6.108
+            }
+          ],
+          "evaluator_sha256": "a66a8f7e88755fa22437edd1d9d28b58a58a06a30825402d01f34e17cc8d7181"
+        },
+        {
+          "layout_id": "g1_bottle_03",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 5.274,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "lateral",
+              "estimated_xyz_m": [
+                0.5071,
+                0.1827,
+                1.0308
+              ],
+              "action": "sweep_forward",
+              "status": "success",
+              "end_s": 5.274
+            }
+          ],
+          "evaluator_sha256": "54b6c84bb299b9845e90eb4b63cb4420cde58b47477f247fc64d7773c0024302"
+        },
+        {
+          "layout_id": "g1_bottle_04",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 5.31,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "lateral",
+              "estimated_xyz_m": [
+                0.3635,
+                0.1538,
+                1.04
+              ],
+              "action": "sweep_side",
+              "status": "success",
+              "end_s": 5.31
+            }
+          ],
+          "evaluator_sha256": "0bafc67a0a839ee9e234374b9f9ccaf097b04c895c056627ca318687243092ce"
+        },
+        {
+          "layout_id": "g1_bottle_05",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 13.714,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "lateral",
+              "estimated_xyz_m": [
+                0.436,
+                0.1145,
+                1.1006
+              ],
+              "action": "sweep_high",
+              "status": "miss",
+              "end_s": 10.1
+            },
+            {
+              "region": "lateral",
+              "estimated_xyz_m": [
+                0.4461,
+                0.1221,
+                1.1013
+              ],
+              "action": "sweep_forward",
+              "status": "success",
+              "end_s": 13.714
+            }
+          ],
+          "evaluator_sha256": "d64b3d485d0621eaa1c09c38459a3a8b44a194cd5b68c852d6fffcff8d3d5a0b"
+        },
+        {
+          "layout_id": "g1_bottle_06",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 5.608,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "central",
+              "estimated_xyz_m": [
+                0.4326,
+                -0.0689,
+                1.1592
+              ],
+              "action": "sweep_forward",
+              "status": "success",
+              "end_s": 5.608
+            }
+          ],
+          "evaluator_sha256": "8d3a49241dd58bb791153ead568ead0b5fb08df274cb19226bb8f103edce4927"
+        },
+        {
+          "layout_id": "g1_bottle_07",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 5.326,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "lateral",
+              "estimated_xyz_m": [
+                0.3669,
+                -0.1566,
+                1.0834
+              ],
+              "action": "sweep_side",
+              "status": "success",
+              "end_s": 5.326
+            }
+          ],
+          "evaluator_sha256": "2a1c628cd8ba21cc231ebf7d4aea922c2b58709ced9758b491655fb6eab0e497"
+        },
+        {
+          "layout_id": "g1_bottle_08",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 13.724,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "lateral",
+              "estimated_xyz_m": [
+                0.3835,
+                0.1314,
+                1.1024
+              ],
+              "action": "sweep_high",
+              "status": "miss",
+              "end_s": 10.0
+            },
+            {
+              "region": "lateral",
+              "estimated_xyz_m": [
+                0.3886,
+                0.1308,
+                1.1038
+              ],
+              "action": "sweep_forward",
+              "status": "success",
+              "end_s": 13.724
+            }
+          ],
+          "evaluator_sha256": "c416fa72286b122931a4eb7109e4bea49a917d46212830fe1b0e1974bd5af8f8"
+        },
+        {
+          "layout_id": "g1_bottle_09",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 5.564,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "lateral",
+              "estimated_xyz_m": [
+                0.4263,
+                -0.1544,
+                1.1019
+              ],
+              "action": "sweep_forward",
+              "status": "success",
+              "end_s": 5.564
+            }
+          ],
+          "evaluator_sha256": "b275984ae746e5e165c39fa02080316431165a1bc9009335a7f7f4a2f9243284"
+        }
+      ],
+      "policy_after_round": {
+        "central": [
+          "sweep_forward",
+          "sweep_side",
+          "sweep_high"
+        ],
+        "lateral": [
+          "sweep_forward",
+          "sweep_side",
+          "sweep_high"
+        ]
+      },
+      "api_usage": {
+        "prompt_tokens": 1279,
+        "completion_tokens": 86,
+        "total_tokens": 1365,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 1279,
+        "latency_s": 3.1079115249449387,
+        "response_model": "deepseek-v4-pro",
+        "request_attempts": 1,
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "seed": 2026121302,
+      "episodes": [
+        {
+          "layout_id": "g1_bottle_00",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 5.372,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "lateral",
+              "estimated_xyz_m": [
+                0.5056,
+                -0.1553,
+                1.1113
+              ],
+              "action": "sweep_forward",
+              "status": "success",
+              "end_s": 5.372
+            }
+          ],
+          "evaluator_sha256": "7fe5123d7af9f0ee89ba1f19f83354dcbda5028e98f495285f3343b3fbb050ed"
+        },
+        {
+          "layout_id": "g1_bottle_01",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 5.622,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "lateral",
+              "estimated_xyz_m": [
+                0.3583,
+                0.1903,
+                1.0773
+              ],
+              "action": "sweep_forward",
+              "status": "success",
+              "end_s": 5.622
+            }
+          ],
+          "evaluator_sha256": "f399692460082fb3837c0bf29479b3289a8ce1f55c7e31613cb65d7221556e64"
+        },
+        {
+          "layout_id": "g1_bottle_02",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 5.946,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "central",
+              "estimated_xyz_m": [
+                0.4642,
+                0.0734,
+                1.1468
+              ],
+              "action": "sweep_forward",
+              "status": "success",
+              "end_s": 5.946
+            }
+          ],
+          "evaluator_sha256": "1be6b87f76393d522302a91354903e83eaff0f6c86d0ed78162b4eb58974ef0a"
+        },
+        {
+          "layout_id": "g1_bottle_03",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 5.256,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "lateral",
+              "estimated_xyz_m": [
+                0.3683,
+                -0.1081,
+                1.1329
+              ],
+              "action": "sweep_forward",
+              "status": "rejected",
+              "reason": "Robot-only IK rejected align: palm error 0.0003m"
+            },
+            {
+              "region": "lateral",
+              "estimated_xyz_m": [
+                0.3683,
+                -0.1081,
+                1.1329
+              ],
+              "action": "sweep_side",
+              "status": "success",
+              "end_s": 5.256
+            }
+          ],
+          "evaluator_sha256": "46f263ca57c21cc3cc42e097cb8844a670ecd4dcdbf39a7e1c3fbae322dd6cd9"
+        },
+        {
+          "layout_id": "g1_bottle_04",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 5.696,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "lateral",
+              "estimated_xyz_m": [
+                0.3806,
+                0.1694,
+                1.1121
+              ],
+              "action": "sweep_forward",
+              "status": "success",
+              "end_s": 5.696
+            }
+          ],
+          "evaluator_sha256": "069b210113ee1d26a056f7d1bb153a5fe57982f77b62eadb07f02e6d67363550"
+        },
+        {
+          "layout_id": "g1_bottle_05",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 5.514,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "central",
+              "estimated_xyz_m": [
+                0.5025,
+                -0.0028,
+                1.0429
+              ],
+              "action": "sweep_forward",
+              "status": "success",
+              "end_s": 5.514
+            }
+          ],
+          "evaluator_sha256": "e7d52fb638e3dada042e68ad44e99bccada3323ac9154cd05d0cdfafd047ac68"
+        },
+        {
+          "layout_id": "g1_bottle_06",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 5.304,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "central",
+              "estimated_xyz_m": [
+                0.3688,
+                0.0861,
+                1.0805
+              ],
+              "action": "sweep_forward",
+              "status": "rejected",
+              "reason": "Robot-only IK rejected approach: palm error 0.0003m"
+            },
+            {
+              "region": "central",
+              "estimated_xyz_m": [
+                0.3688,
+                0.0861,
+                1.0805
+              ],
+              "action": "sweep_side",
+              "status": "success",
+              "end_s": 5.304
+            }
+          ],
+          "evaluator_sha256": "250f326fe03c9da2b39d24eab0bd9793726ce3bf14722dbc5e2ac4511bb9def4"
+        },
+        {
+          "layout_id": "g1_bottle_07",
+          "success": false,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 2.0,
+          "terminal": {
+            "left_support": false,
+            "hand_contact": false
+          },
+          "steps": [
+            {
+              "region": "central",
+              "estimated_xyz_m": [
+                0.3991,
+                -0.0133,
+                1.1028
+              ],
+              "action": "sweep_forward",
+              "status": "rejected",
+              "reason": "Robot-only IK rejected approach: palm error 0.0003m"
+            },
+            {
+              "region": "central",
+              "estimated_xyz_m": [
+                0.3991,
+                -0.0133,
+                1.1028
+              ],
+              "action": "sweep_side",
+              "status": "rejected",
+              "reason": "Robot-only IK rejected strike_4: palm error 0.0002m"
+            },
+            {
+              "region": "central",
+              "estimated_xyz_m": [
+                0.3991,
+                -0.0133,
+                1.1028
+              ],
+              "action": "sweep_high",
+              "status": "rejected",
+              "reason": "Robot-only IK rejected align: palm error 0.0003m"
+            }
+          ],
+          "evaluator_sha256": "6594ce99e6f81527ec47aa386b4ec46ba97cfbf574c75c2513fdd8be5ab64d49"
+        },
+        {
+          "layout_id": "g1_bottle_08",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 5.646,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "lateral",
+              "estimated_xyz_m": [
+                0.4044,
+                0.154,
+                1.1607
+              ],
+              "action": "sweep_forward",
+              "status": "success",
+              "end_s": 5.646
+            }
+          ],
+          "evaluator_sha256": "9c33b9d79d76b64b59849eed503697303bb693459fc45979faa2a7db7b3ff793"
+        },
+        {
+          "layout_id": "g1_bottle_09",
+          "success": true,
+          "fall": false,
+          "invalid": false,
+          "physics_s": 5.528,
+          "terminal": {
+            "left_support": true,
+            "hand_contact": true
+          },
+          "steps": [
+            {
+              "region": "central",
+              "estimated_xyz_m": [
+                0.4879,
+                -0.0411,
+                1.1017
+              ],
+              "action": "sweep_forward",
+              "status": "success",
+              "end_s": 5.528
+            }
+          ],
+          "evaluator_sha256": "427b2ddc3b61904246809f1817d501fbbed398a8c4158327bb52a75aef32fa6c"
+        }
+      ],
+      "policy_after_round": {
+        "central": [
+          "sweep_forward",
+          "sweep_side",
+          "sweep_high"
+        ],
+        "lateral": [
+          "sweep_side",
+          "sweep_forward",
+          "sweep_high"
+        ]
+      },
+      "api_usage": {
+        "prompt_tokens": 2584,
+        "completion_tokens": 97,
+        "total_tokens": 2681,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 2584,
+        "latency_s": 3.381282420945354,
+        "response_model": "deepseek-v4-pro",
+        "request_attempts": 1,
+        "finish_reason": "stop"
+      }
+    }
+  ],
+  "evaluation": [
+    {
+      "layout_id": "g1_bottle_00",
+      "success": true,
+      "fall": false,
+      "invalid": false,
+      "physics_s": 5.262,
+      "terminal": {
+        "left_support": true,
+        "hand_contact": true
+      },
+      "steps": [
+        {
+          "region": "central",
+          "estimated_xyz_m": [
+            0.3798,
+            -0.0793,
+            1.0976
+          ],
+          "action": "sweep_forward",
+          "status": "rejected",
+          "reason": "Robot-only IK rejected approach: palm error 0.0003m"
+        },
+        {
+          "region": "central",
+          "estimated_xyz_m": [
+            0.3798,
+            -0.0793,
+            1.0976
+          ],
+          "action": "sweep_side",
+          "status": "success",
+          "end_s": 5.262
+        }
+      ],
+      "evaluator_sha256": "cb1b51e4d0be9acbfd321b27d9ec99ec60dc2d2535a754c704a56a533621b6c5"
+    },
+    {
+      "layout_id": "g1_bottle_01",
+      "success": true,
+      "fall": false,
+      "invalid": false,
+      "physics_s": 5.276,
+      "terminal": {
+        "left_support": true,
+        "hand_contact": true
+      },
+      "steps": [
+        {
+          "region": "central",
+          "estimated_xyz_m": [
+            0.4531,
+            -0.0099,
+            1.0366
+          ],
+          "action": "sweep_forward",
+          "status": "rejected",
+          "reason": "Robot-only IK rejected align: palm error 0.0002m"
+        },
+        {
+          "region": "central",
+          "estimated_xyz_m": [
+            0.4531,
+            -0.0099,
+            1.0366
+          ],
+          "action": "sweep_side",
+          "status": "success",
+          "end_s": 5.276
+        }
+      ],
+      "evaluator_sha256": "b1f6ccf4577fdf0873f162dd2790ea2222a41a2e727a6940010cb4b8ac3826d7"
+    },
+    {
+      "layout_id": "g1_bottle_02",
+      "success": true,
+      "fall": false,
+      "invalid": false,
+      "physics_s": 5.442,
+      "terminal": {
+        "left_support": true,
+        "hand_contact": true
+      },
+      "steps": [
+        {
+          "region": "central",
+          "estimated_xyz_m": [
+            0.4898,
+            0.0378,
+            1.059
+          ],
+          "action": "sweep_forward",
+          "status": "success",
+          "end_s": 5.442
+        }
+      ],
+      "evaluator_sha256": "2d0e9ed1df5e9937519dd7b4b230b80fe2537f7a3d41ad4365a5806bec03ea4f"
+    },
+    {
+      "layout_id": "g1_bottle_03",
+      "success": true,
+      "fall": false,
+      "invalid": false,
+      "physics_s": 5.314,
+      "terminal": {
+        "left_support": true,
+        "hand_contact": true
+      },
+      "steps": [
+        {
+          "region": "lateral",
+          "estimated_xyz_m": [
+            0.3741,
+            0.1575,
+            1.1404
+          ],
+          "action": "sweep_side",
+          "status": "success",
+          "end_s": 5.314
+        }
+      ],
+      "evaluator_sha256": "cc6e671554808f0047fd8bf543909a5dc90ef1855bd1b8631f1ed2806428e92d"
+    },
+    {
+      "layout_id": "g1_bottle_04",
+      "success": true,
+      "fall": false,
+      "invalid": false,
+      "physics_s": 5.246,
+      "terminal": {
+        "left_support": true,
+        "hand_contact": true
+      },
+      "steps": [
+        {
+          "region": "lateral",
+          "estimated_xyz_m": [
+            0.3994,
+            -0.1293,
+            1.1291
+          ],
+          "action": "sweep_side",
+          "status": "success",
+          "end_s": 5.246
+        }
+      ],
+      "evaluator_sha256": "f1e8851abb4eef6eb80a8c84fbceff5422ae95d55215e1c34d595d8b2deb809e"
+    },
+    {
+      "layout_id": "g1_bottle_05",
+      "success": true,
+      "fall": false,
+      "invalid": false,
+      "physics_s": 5.236,
+      "terminal": {
+        "left_support": true,
+        "hand_contact": true
+      },
+      "steps": [
+        {
+          "region": "lateral",
+          "estimated_xyz_m": [
+            0.3547,
+            -0.176,
+            1.1259
+          ],
+          "action": "sweep_side",
+          "status": "success",
+          "end_s": 5.236
+        }
+      ],
+      "evaluator_sha256": "d372b7c6e341b148d500602345501a2836dc10e5ebf080a029a7479385a7753e"
+    },
+    {
+      "layout_id": "g1_bottle_06",
+      "success": true,
+      "fall": false,
+      "invalid": false,
+      "physics_s": 5.526,
+      "terminal": {
+        "left_support": true,
+        "hand_contact": true
+      },
+      "steps": [
+        {
+          "region": "lateral",
+          "estimated_xyz_m": [
+            0.4194,
+            -0.1799,
+            1.1586
+          ],
+          "action": "sweep_side",
+          "status": "success",
+          "end_s": 5.526
+        }
+      ],
+      "evaluator_sha256": "c6e058bae2e2b11b349fac847635d3205502a65a481238fe247ca8cb8ccddea8"
+    },
+    {
+      "layout_id": "g1_bottle_07",
+      "success": true,
+      "fall": false,
+      "invalid": false,
+      "physics_s": 5.732,
+      "terminal": {
+        "left_support": true,
+        "hand_contact": true
+      },
+      "steps": [
+        {
+          "region": "lateral",
+          "estimated_xyz_m": [
+            0.5025,
+            0.1894,
+            1.0883
+          ],
+          "action": "sweep_side",
+          "status": "success",
+          "end_s": 5.732
+        }
+      ],
+      "evaluator_sha256": "bcde0006b47350e38f8643407704588ec2e3566df7c11ff97ebe56a44a1c3dcd"
+    },
+    {
+      "layout_id": "g1_bottle_08",
+      "success": true,
+      "fall": false,
+      "invalid": false,
+      "physics_s": 5.844,
+      "terminal": {
+        "left_support": true,
+        "hand_contact": true
+      },
+      "steps": [
+        {
+          "region": "lateral",
+          "estimated_xyz_m": [
+            0.4645,
+            0.1722,
+            1.1756
+          ],
+          "action": "sweep_side",
+          "status": "success",
+          "end_s": 5.844
+        }
+      ],
+      "evaluator_sha256": "cff405caf1886a21f53f63ba996045a3d5a260392ef0c579bfc55b80693f8b11"
+    },
+    {
+      "layout_id": "g1_bottle_09",
+      "success": true,
+      "fall": false,
+      "invalid": false,
+      "physics_s": 5.234,
+      "terminal": {
+        "left_support": true,
+        "hand_contact": true
+      },
+      "steps": [
+        {
+          "region": "lateral",
+          "estimated_xyz_m": [
+            0.3924,
+            -0.1255,
+            1.101
+          ],
+          "action": "sweep_side",
+          "status": "success",
+          "end_s": 5.234
+        }
+      ],
+      "evaluator_sha256": "d1b7845089c6b433f34c531d1de7e2fec4fabf6711bd3cdfffe28df597c24944"
+    }
+  ]
+}
