@@ -6,7 +6,7 @@
 
 **Recursive Self-Improvement for Humanoid Whole-Body Manipulation<br>through World-Model Planning and Active Perception**
 
-[![arXiv](https://img.shields.io/badge/arXiv-2611.41697-b31b1b)](https://arxiv.org/abs/2611.41697) [![Paper](https://img.shields.io/badge/Paper-PDF-b31b1b)](https://ytydt-reuz.github.io/WB-RSI-Website/assets/documents/WB-RSI-paper.pdf) [![Project WebPage](https://img.shields.io/badge/Project-webpage-00a3a6)](https://ytydt-reuz.github.io/WB-RSI-Website/) [![Videos](https://img.shields.io/badge/Robot-videos-blue)](https://ytydt-reuz.github.io/WB-RSI-Website/#real-robots) [![Hardware](https://img.shields.io/badge/Hardware-Unitree%20G1-6f42c1)](#-tasks) [![License](https://img.shields.io/badge/License-Apache%202.0-green)](LICENSE)
+[![arXiv](https://img.shields.io/badge/arXiv-2611.41697-b31b1b)](https://arxiv.org/abs/2611.41697) [![Paper](https://img.shields.io/badge/Paper-PDF-b31b1b)](https://ytydt-reuz.github.io/WB-RSI-Website/assets/documents/WB-RSI-paper.pdf) [![Project WebPage](https://img.shields.io/badge/Project-webpage-00a3a6)](https://ytydt-reuz.github.io/WB-RSI-Website/) [![Videos](https://img.shields.io/badge/Robot-videos-blue)](https://ytydt-reuz.github.io/WB-RSI-Website/#real-robots) [![Hardware](https://img.shields.io/badge/Hardware-Unitree%20G1-6f42c1)](#-tasks) [![Built on RAX](https://img.shields.io/badge/Built%20on-RAX-ff6f00?logo=github)](https://github.com/robot-agent-exploration/rax) [![License](https://img.shields.io/badge/License-Apache%202.0-green)](LICENSE)
 
 </div>
 
@@ -67,6 +67,23 @@ after every deployment consolidates what happened into memory and reusable skill
   verify the task geometry before contact.
 - 🤖 **One whole-body interface.** Skill reuse, predictive planning, active observation and failure
   recovery all act through the same SONIC command stream.
+
+## 🧬 Built on RAX
+
+WB-RSI is built on [**RAX**](https://github.com/robot-agent-exploration/rax)
+(**R**obot **A**gent e**X**ploration), an open-source framework for robot agents that scales
+online exploration into memory and verified skills. The WB-RSI MuJoCo tasks (box transfer, bottle
+knockdown and large-object pushing) run on RAX, and WB-RSI extends its explore-then-consolidate
+loop to humanoid whole-body manipulation with world-model planning and active perception.
+
+- 🌐 **RAX code:** [robot-agent-exploration/rax](https://github.com/robot-agent-exploration/rax),
+  with simulation (RoboDojo, BEHAVIOR-1K, HumanoidArena, DexJoCo, LIBERO) and real-robot
+  (Franka, RB-Y1) branches.
+- 🤖 **Humanoid branch:** [`humanoid-arena`](https://github.com/robot-agent-exploration/rax/tree/humanoid-arena/container)
+  runs a Unitree G1 with Dex3 hands under the SONIC whole-body controller.
+- 📄 **Paper:** [Scaling Online Exploration for Robot Agents](https://arxiv.org/abs/2610.22496).
+
+If WB-RSI is useful to you, please also ⭐ [RAX](https://github.com/robot-agent-exploration/rax).
 
 ## 🧠 How WB-RSI works
 
@@ -131,7 +148,8 @@ cd WB-RSI
 
 ## 🙏 Acknowledgements
 
-WB-RSI builds on [MuJoCo](https://mujoco.org), the Unitree G1 model from
+WB-RSI is built on [RAX](https://github.com/robot-agent-exploration/rax). It also builds on
+[MuJoCo](https://mujoco.org), the Unitree G1 model from
 [MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie/tree/main/unitree_g1),
 NVIDIA [GEAR-SONIC](https://huggingface.co/nvidia/GEAR-SONIC) and the
 [HumanoidArena](https://github.com/William-wAng618/HumanoidArena) SONIC action provider.
