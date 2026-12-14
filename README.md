@@ -131,13 +131,12 @@ cd WB-RSI
 
 ## 🙏 Acknowledgements
 
-We thank the [RAX](https://github.com/robot-agent-exploration/rax) team: our MuJoCo simulation
-tasks are built on RAX ([paper](https://arxiv.org/abs/2610.22496)).
-
-WB-RSI also builds on [MuJoCo](https://mujoco.org), the Unitree G1 model from
+WB-RSI is built on [RAX](https://github.com/robot-agent-exploration/rax)
+([paper](https://arxiv.org/abs/2610.22496)), [MuJoCo](https://mujoco.org), the Unitree G1 model from
 [MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie/tree/main/unitree_g1),
 NVIDIA [GEAR-SONIC](https://huggingface.co/nvidia/GEAR-SONIC) and the
-[HumanoidArena](https://github.com/William-wAng618/HumanoidArena) SONIC action provider.
+[HumanoidArena](https://github.com/William-wAng618/HumanoidArena) SONIC action provider. We thank
+the authors of these projects for making their work openly available.
 
 ## 📄 License
 
