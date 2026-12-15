@@ -37,7 +37,7 @@ All clips are from a physical Unitree G1. Click a clip for more videos on the [p
 </tr>
 <tr>
 <td align="center"><b>Floor-to-table box transfer</b><br><sub>16/20 on hardware · <a href="G1-box-transfer/">code</a></sub></td>
-<td align="center"><b>Elevated-bottle knockdown</b><br><sub>18/20 on hardware · <a href="G1-bottle-knockdown/">code</a></sub></td>
+<td align="center"><b>Elevated-bottle knockdown</b><br><sub>18/20 on hardware · <a href="G1-real-bottle-knockdown/">hardware</a> · <a href="G1-bottle-knockdown/">MuJoCo</a></sub></td>
 <td align="center"><b>Goal-directed tape pushing</b><br><sub>19/20 on hardware · <a href="G1-real-tape-pushing/">code</a></sub></td>
 </tr>
 </table>
@@ -112,6 +112,7 @@ after every deployment consolidates what happened into memory and reusable skill
 | --- | --- | --- |
 | [`G1-box-transfer`](G1-box-transfer/) | 🖥️ MuJoCo · G1 with Dex3 hands | Floor-to-table transfer, Flash → Pro orchestration, active perception, a verified skill and optional [World Model Planning](G1-box-transfer/#world-model-planning). |
 | [`G1-bottle-knockdown`](G1-bottle-knockdown/) | 🖥️ MuJoCo · full-body G1 with SONIC | Low- and [high-support active perception](G1-bottle-knockdown/#high-support-and-active-perception) settings (10/10 each), DeepSeek policy updates, frozen policies, evaluation videos and a [World Model Planning replay](G1-bottle-knockdown/#world-model-planning). |
+| [`G1-real-bottle-knockdown`](G1-real-bottle-knockdown/) | 🦾 G1 hardware · D435i and SONIC | [Synchronized three-panel demo](G1-real-bottle-knockdown/media/three-panel.mp4?raw=true), active perception, RGB-D localization, two sweep skills and optional [World Model Planning](G1-real-bottle-knockdown/#world-model-planning). |
 | [`G1-real-tape-pushing`](G1-real-tape-pushing/) | 🦾 G1 hardware · NVIDIA SONIC | Synchronized camera and joint feedback, 50 Hz whole-body reference packets, goal verification, [World Model Planning](G1-real-tape-pushing/#world-model-planning) and optional skill ordering. |
 
 ## 🚀 Getting started
@@ -126,6 +127,7 @@ cd WB-RSI
 | Run box transfer in MuJoCo | [`G1-box-transfer`](G1-box-transfer/README.md) |
 | Replay the frozen bottle-knockdown policies offline | [`G1-bottle-knockdown`](G1-bottle-knockdown/README.md#reproduce-the-frozen-policies) |
 | Let DeepSeek update a policy across rounds | [`G1-bottle-knockdown`](G1-bottle-knockdown/README.md#update-the-low-support-policy-with-deepseek) |
+| Replay the real bottle observations or connect a G1 | [`G1-real-bottle-knockdown`](G1-real-bottle-knockdown/README.md#replay-the-recorded-observations) |
 | Connect a physical G1 and run tape pushing | [`G1-real-tape-pushing`](G1-real-tape-pushing/README.md#connect-the-robot) |
 | Plug in my own world model | [`G1-real-tape-pushing`](G1-real-tape-pushing/README.md#world-model-planning) |
 
